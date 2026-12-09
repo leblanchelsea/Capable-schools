@@ -45,11 +45,33 @@ ul.do li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:
 .steps b{font-family:var(--label)}
 .contact{text-align:center}
 .contact p{margin-left:auto;margin-right:auto}
+
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.card{transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--sage)}
+.btn{transition:background .15s ease,transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.quiz{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:18px}
+@media (max-width:760px){.quiz{grid-template-columns:minmax(0,1fr)}}
+.sliders{display:grid;gap:20px}
+.q label{display:flex;justify-content:space-between;gap:12px;font:700 .95rem/1.3 var(--label);margin-bottom:6px}
+.q output{font-variant-numeric:tabular-nums;color:var(--leaf);white-space:nowrap}
+.q input[type=range]{width:100%;accent-color:var(--sage);height:28px;margin:0}
+.result{background:var(--sage);color:#fff;border-radius:10px;padding:26px 22px;position:sticky;top:12px;min-width:0}
+.result .eyebrow{font:700 .75rem var(--label);letter-spacing:.18em;text-transform:uppercase;opacity:.9;margin:0 0 6px}
+.result .big{font:700 clamp(2.4rem,9vw,3.4rem)/1.05 var(--label);margin:0 0 6px;font-variant-numeric:tabular-nums}
+.result .yr{font-size:1.15rem;margin:0 0 16px}
+.result .fine{font-size:.9rem;opacity:.95;margin:14px 0 0;line-height:1.4}
+.result .btn{background:#fff;color:var(--deep)}
+.result .btn:hover{background:var(--cream)}
+.bar{height:10px;border-radius:5px;background:rgba(255,255,255,.28);overflow:hidden;margin:0 0 16px}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .35s ease}
 footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;font-size:.95rem;color:var(--muted)}
 </style>
 <div class="col">
 <header class="nav">
-  <a href="#services">Services</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
+  <a href="#quiz">Time calculator</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
 </header>
 
 <div class="hero">
@@ -74,7 +96,30 @@ footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;fo
   <p class="kicker">Operations &amp; AI Systems for School Leaders</p>
   <p class="tag">You run the school. We run the systems behind it.</p>
   <a class="btn" href="#contact">Book a free call</a>
+  <p class="small" style="margin:16px 0 0"><a href="#quiz">Or see how many hours you could get back</a></p>
 </div>
+
+<section id="quiz">
+  <h2>How many hours could you get back?</h2>
+  <p>Slide each one to the hours your office spends on it in a typical week. You'll see a rough estimate of what simpler systems and AI tools could free up.</p>
+  <div class="quiz">
+    <div class="sliders">
+      <div class="q"><label for="q1">Parent emails, calls and newsletters <output id="o1"></output></label><input id="q1" type="range" min="0" max="15" step="0.5" value="3"></div>
+      <div class="q"><label for="q2">Scheduling, coverage and calendars <output id="o2"></output></label><input id="q2" type="range" min="0" max="15" step="0.5" value="3"></div>
+      <div class="q"><label for="q3">Staff onboarding and training <output id="o3"></output></label><input id="q3" type="range" min="0" max="15" step="0.5" value="3"></div>
+      <div class="q"><label for="q4">Payroll prep, reports and records <output id="o4"></output></label><input id="q4" type="range" min="0" max="15" step="0.5" value="3"></div>
+      <div class="q"><label for="q5">Compliance and documentation <output id="o5"></output></label><input id="q5" type="range" min="0" max="15" step="0.5" value="3"></div>
+    </div>
+    <div class="result" aria-live="polite">
+      <p class="eyebrow">Your estimate</p>
+      <p class="big" id="big">&nbsp;</p>
+      <p class="yr" id="yr">&nbsp;</p>
+      <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+      <a class="btn" href="https://calendly.com/leblanchelsea/30min">Find out where yours is hiding</a>
+      <p class="fine" id="fine">This is a rough estimate, not a promise. It assumes simpler systems and AI tools can save about 25% to 50% of the time spent on repeat admin tasks, over a 36-week school year. Real results depend on your school.</p>
+    </div>
+  </div>
+</section>
 
 <section id="services">
   <h2>Less scrambling. More time for students.</h2>
@@ -125,3 +170,21 @@ footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;fo
 
 <footer>&copy; 2026 Capable Schools &middot; Jarreau, Louisiana &middot; Remote across Louisiana and the Gulf South</footer>
 </div>
+<script>
+(function(){
+  var ids=[1,2,3,4,5],LOW=0.25,HIGH=0.5,WEEKS=36;
+  function fmt(n){var r=Math.round(n*2)/2;return (r%1===0)?String(r):r.toFixed(1)}
+  function upd(){
+    var t=0;
+    ids.forEach(function(i){var v=parseFloat(document.getElementById('q'+i).value)||0;t+=v;document.getElementById('o'+i).textContent=fmt(v)+' hrs/wk'});
+    var big=document.getElementById('big'),yr=document.getElementById('yr'),fill=document.getElementById('fill');
+    if(t<=0){big.textContent='Slide to start';yr.textContent='Add the hours your office spends each week.';fill.style.width='0';return}
+    var lo=t*LOW,hi=t*HIGH;
+    big.textContent=fmt(lo)+' to '+fmt(hi)+' hrs a week';
+    yr.textContent='About '+Math.round(lo*WEEKS)+' to '+Math.round(hi*WEEKS)+' hours over a school year, out of '+fmt(t)+' hours a week now.';
+    fill.style.width=Math.min(100,HIGH*100)+'%';
+  }
+  ids.forEach(function(i){document.getElementById('q'+i).addEventListener('input',upd)});
+  upd();
+})();
+</script>
