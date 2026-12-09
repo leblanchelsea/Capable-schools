@@ -79,11 +79,44 @@ details.art .body{padding:0 18px 18px}
 details.art .body p,details.art .body li{font-size:1.1rem;max-width:62ch}
 details.art .body ul,details.art .body ol{margin:0 0 14px;padding-left:22px;display:grid;gap:6px}
 .min{font:600 .8rem var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-top:2px}
+
+.ed-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:18px}
+.ed-form label{display:grid;gap:5px;font:700 .9rem/1.3 var(--label)}
+.ed-form input,.ed-form select{font:400 1.05rem var(--serif);padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--paper);color:var(--deep);width:100%;min-width:0}
+.ed-form .wide{grid-column:1/-1}
+.ed-form small{font:400 .85rem var(--serif);color:var(--muted)}
+.ed-note{background:var(--paper);border:2px solid var(--gold);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:1.05rem}
+.ed-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.ed-btns button.btn{border:0;cursor:pointer}
+.ed-btns button.alt{background:transparent;color:var(--leaf);border:2px solid var(--sage)}
+.ed-btns button.alt:hover{background:var(--sage);color:#fff}
+.ed-out{margin-top:24px;display:grid;gap:18px}
+.ed-out[hidden]{display:none}
+.ed-out h3{font:700 1.15rem var(--label);margin:0 0 8px}
+.ed-block{background:var(--paper);border:2px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.ed-block ul{margin:0;padding-left:22px;display:grid;gap:6px}
+.ed-block li,.ed-block p{font-size:1.08rem;max-width:68ch}
+.ed-block p{margin:0 0 8px}
+.ed-table{width:100%;border-collapse:collapse;font-size:1rem}
+.ed-table th,.ed-table td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.ed-table th{background:var(--cream);font-family:var(--label);font-size:.85rem}
+.ed-scroll{overflow-x:auto}
+.ed-status{font-size:.95rem;color:var(--leaf);min-height:1.4em;margin:8px 0 0}
+
+.tp-head{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.tp-head img{width:170px;max-width:42%;height:auto;flex:none}
+.tp-head>div{flex:1 1 280px;min-width:0}
+.tp-tag{font:italic 1.35rem var(--serif);color:var(--leaf);margin:-4px 0 10px}
+.ed-form textarea{font:400 1.05rem var(--serif);padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--paper);color:var(--deep);width:100%;min-width:0;resize:vertical}
+.ed-groups{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:16px;border:2px dashed var(--line);border-radius:8px;padding:14px}
+.ed-groups[hidden]{display:none}
+.tp-prompt{width:100%;min-height:340px;font:400 .98rem/1.5 ui-monospace,Menlo,Consolas,monospace;padding:14px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--deep)}
+.tp-tips{margin:12px 0 0;padding-left:22px;display:grid;gap:6px}
 footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;font-size:.95rem;color:var(--muted)}
 </style>
 <div class="col">
 <header class="nav">
-  <a href="#quiz">Time calculator</a><a href="#services">Services</a><a href="#free">Free for educators</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
+  <a href="#quiz">Time calculator</a><a href="#services">Services</a><a href="#teacherspet">Teacher's Pet</a><a href="#free">Free for educators</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
 </header>
 
 <div class="hero">
@@ -146,6 +179,55 @@ footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;fo
   </ul>
   <p class="small" style="margin-top:14px">Funding work is a flat fee, never a percentage of a grant, and no one can guarantee a grant will be awarded. Compliance work covers organization and paperwork flow only. It is not legal advice.</p>
   <p style="margin-top:14px"><b style="font-family:var(--label)">Who it's for:</b> small private schools, early learning centers, tutoring companies and special education agencies in Louisiana and the Gulf South.</p>
+</section>
+
+<section id="teacherspet">
+  <div class="tp-head">
+    <img src="teachers-pet-mascot.png" alt="Cartoon of a curly chocolate puppy wearing round glasses, the Teacher's Pet mascot" width="170" height="175">
+    <div>
+      <h2>Teacher's Pet</h2>
+      <p class="tp-tag">for when your educator brain is &ldquo;woofed&rdquo;</p>
+      <p>A free prompt builder for teachers and school leaders. Pick your role and task, answer a few quick questions, and get a detailed, ready-to-paste prompt for any AI tool. Nothing you type leaves your device.</p>
+    </div>
+  </div>
+  <div class="ed-note"><b>Privacy:</b> Describe the situation, not the people. Do not type student, family or staff names or other personal information. Anything an AI gives you is a draft for your professional judgment. It does not replace IEPs, 504 plans, legal review or your school's policies.</div>
+  <form class="ed-form" id="tpForm" onsubmit="return false">
+    <label for="tpRole">I am a<select id="tpRole"><option value="teacher">Teacher</option><option value="admin">School administrator or leader</option></select></label>
+    <label for="tpTask">I need help to<select id="tpTask"></select></label>
+    <label for="tpLevel">Grade level<select id="tpLevel"><option>Not grade-specific</option><option>Pre-K</option><option>Kindergarten</option><option>1st grade</option><option>2nd grade</option><option>3rd grade</option><option>4th grade</option><option>5th grade</option><option>6th grade</option><option>7th grade</option><option>8th grade</option><option>High school</option><option>Staff or adults</option></select></label>
+    <label for="tpArea">Subject or area<input id="tpArea" type="text" maxlength="100" placeholder="Example: 3rd grade math, or staff communication"></label>
+    <label class="wide" for="tpGoal">What do you need? Say it in plain words<textarea id="tpGoal" rows="3" maxlength="600" placeholder="Example: students keep mixing up numerators and denominators when comparing fractions"></textarea><small>The more specific you are, the better the prompt. No names.</small></label>
+    <div class="ed-groups" id="tpGroups" hidden>
+      <label for="tpBelow">Students below level<input id="tpBelow" type="number" min="0" max="60" value="6"></label>
+      <label for="tpOn">Students on level<input id="tpOn" type="number" min="0" max="60" value="12"></label>
+      <label for="tpAbove">Students above level<input id="tpAbove" type="number" min="0" max="60" value="4"></label>
+      <label for="tpMin">Minutes for the block<input id="tpMin" type="number" min="15" max="180" step="5" value="45"></label>
+    </div>
+    <label for="tpAudience">Who will read or use it? (optional)<input id="tpAudience" type="text" maxlength="100" placeholder="Example: families, my staff, my students"></label>
+    <label for="tpTone">Tone<select id="tpTone"><option>Warm and professional</option><option>Direct and concise</option><option>Encouraging</option><option>Formal</option><option>Friendly and casual</option></select></label>
+    <label for="tpLength">Length<select id="tpLength"><option>Short and quick to use</option><option selected>Medium</option><option>Detailed</option></select></label>
+    <label for="tpMust">Must include (optional)<input id="tpMust" type="text" maxlength="160" placeholder="Example: a vocabulary list, a deadline"></label>
+    <label class="wide" for="tpContext">Background or what you've already tried (optional)<input id="tpContext" type="text" maxlength="200" placeholder="Example: whole-class reteach, number lines, tight on time"></label>
+  </form>
+  <div class="ed-btns">
+    <button type="button" class="btn" id="tpBuild">Build my prompt</button>
+    <button type="button" class="btn alt" id="tpCopy" hidden>Copy prompt</button>
+  </div>
+  <p class="ed-status" id="tpStatus" aria-live="polite"></p>
+  <div class="ed-out" id="tpResult" hidden>
+    <div class="ed-block">
+      <h3>Your prompt</h3>
+      <textarea class="tp-prompt" id="tpPrompt" readonly aria-label="Your generated prompt"></textarea>
+      <h3 style="margin-top:16px">How to use it</h3>
+      <ul class="tp-tips">
+        <li>Paste it into Gemini, ChatGPT, Claude or any AI tool you already use.</li>
+        <li>Read the answer and edit it. Replace any placeholders like [Student A] yourself.</li>
+        <li>Follow up with &ldquo;make it shorter,&rdquo; &ldquo;simpler for grade 2,&rdquo; or &ldquo;give me a second version.&rdquo;</li>
+        <li>Check facts, standards and policies against your own sources.</li>
+      </ul>
+      <p style="margin-top:12px">Made by Capable Schools.</p>
+    </div>
+  </div>
 </section>
 
 <section id="free">
@@ -261,5 +343,101 @@ footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;fo
   }
   ids.forEach(function(i){document.getElementById('q'+i).addEventListener('input',upd)});
   upd();
+})();
+</script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var PERSONA={
+    teacher:"an experienced, practical K-12 instructional coach and curriculum specialist who helps busy classroom teachers",
+    admin:"an experienced school administrator and operations consultant who helps busy school leaders"
+  };
+  var TASKS={
+    teacher:[
+      {id:"lesson",label:"plan a lesson",what:"plan a lesson",out:["A clear learning objective in student-friendly words","Materials needed","A short warm-up","Direct instruction or modeling, step by step","Guided practice","Independent practice","A quick check for understanding","Ways to support students who struggle and extend students who are ready","An exit ticket","Suggested time for each part"]},
+      {id:"smallgroup",label:"plan small groups, differentiation or intervention",what:"plan differentiated small-group instruction and intervention",groups:true,out:["A quick 3 to 5 item check to confirm who belongs in each group","A rotation schedule with times for each group","A short mini-lesson for each group, with an example","A task for each non-teacher station that students can do without me","A day-by-day plan for the next 5 days that includes a way to monitor progress","What to try if a group is still stuck, including going back one prerequisite skill"]},
+      {id:"intervention",label:"close a skill gap with a reteach or intervention plan",what:"plan a reteach or academic intervention for a skill gap",out:["The prerequisite skills to check first, working backward","A 4 to 6 week plan with a weekly focus","Short daily activities of 10 to 20 minutes","How to monitor progress each week","Clear signs a student is ready to move on","When to bring in my school's support team"]},
+      {id:"feedback",label:"give feedback on student work",what:"give effective feedback on student work",out:["A simple feedback framework: one strength, one next step, one question","Sentence stems I can reuse","Two or three examples of specific, kind feedback for different performance levels","A 2-minute conference script","A fast way to give feedback to a whole class when time is short"],extra:"I will not paste student names or full student work. Ask me to describe the work or criteria if you need more."},
+      {id:"rubric",label:"build a rubric or checklist",what:"create a rubric and checklist",out:["A 4-level rubric in a table with clear criteria","A student-friendly version in kid language","A short checklist students can use before turning work in","One example of each level"]},
+      {id:"assessment",label:"create a quick quiz or assessment",what:"create a quick assessment",out:["A mix of question types","An answer key","A short scoring guide","What each missed question tells me about what to reteach"]},
+      {id:"family",label:"write a message to families",what:"write a message to families",out:["A clear subject line","A short, warm message of 120 to 180 words","One clear call to action","A second, shorter version for a text or app message"]},
+      {id:"update",label:"write a class newsletter or update",what:"write a class newsletter or weekly update",out:["A catchy title","Short sections for what we learned, what is coming up and reminders","A friendly closing","A version I can paste into an app or email"]}
+    ],
+    admin:[
+      {id:"memo",label:"write a staff memo or announcement",what:"write a staff memo or announcement",out:["A clear subject line","A short opening that says what this is and why it matters","The key details in bullets: what, who, when, what staff must do","A supportive, respectful close","A one-sentence version for a quick message"]},
+      {id:"familycomm",label:"write a family or community communication",what:"write a communication to families or the community",out:["A clear subject line","A calm, clear message of 150 to 250 words","The next step families should take, if any","A shorter text-message version","A short list of questions families might ask and suggested answers"]},
+      {id:"agenda",label:"plan a meeting agenda",what:"plan a meeting agenda",out:["The meeting purpose and desired outcomes","A timed agenda","Who leads each item","A short list of decisions to make","A follow-up message with action items and owners"]},
+      {id:"policy",label:"draft a policy or handbook section",what:"draft a policy or handbook section",out:["A plain-language draft with headings","The purpose, who it applies to, and the procedure in steps","Questions my leadership team should decide before adopting it","A list of anything that needs legal or district review"]},
+      {id:"schedule",label:"build a schedule, duty or coverage plan",what:"plan a schedule, duty or coverage plan",out:["A proposed schedule in a table","Notes on conflicts and tight spots","A fair way to rotate duties","A short message to staff explaining the plan"]},
+      {id:"pd",label:"plan a staff training or PD session",what:"plan a staff professional development session",out:["Learning goals for staff","A timed agenda","An opening activity and a practice activity","A way to check what staff learned","A follow-up plan for the next 4 weeks"]},
+      {id:"observe",label:"prepare walkthrough or observation feedback",what:"prepare supportive classroom walkthrough or observation feedback",out:["A simple feedback structure: strength, question, next step","Sample wording that is specific and kind","A short coaching conversation script","A follow-up plan"],extra:"I will not name any teacher or student."},
+      {id:"grant",label:"outline a grant narrative or funding request",what:"outline a grant narrative or funding request",out:["A statement of need written in plain language","Goals and measurable outcomes","Activities and a timeline","A simple evaluation plan","A list of facts and numbers I must fill in myself"]}
+    ]
+  };
+  function el(tag,text){var e=document.createElement(tag);if(text!=null)e.textContent=text;return e}
+  function current(){var list=TASKS[$('tpRole').value];for(var i=0;i<list.length;i++){if(list[i].id===$('tpTask').value)return list[i]}return list[0]}
+  function fillTasks(){
+    var list=TASKS[$('tpRole').value],sel=$('tpTask');
+    sel.textContent="";
+    list.forEach(function(t){var o=el('option',t.label);o.value=t.id;sel.appendChild(o)});
+    syncGroups();
+  }
+  function syncGroups(){$('tpGroups').hidden=!current().groups}
+  function num(id){var v=parseInt($(id).value,10);return isNaN(v)||v<0?0:v}
+  function val(id){return $(id).value.trim()}
+  function build(){
+    var goal=val('tpGoal'),status=$('tpStatus');
+    if(!goal){status.textContent="Tell me what you need in the box above, and I will build the prompt.";$('tpResult').hidden=true;$('tpCopy').hidden=true;$('tpGoal').focus();return}
+    status.textContent="";
+    var role=$('tpRole').value,t=current(),L=[];
+    L.push("You are "+PERSONA[role]+".","");
+    L.push("TASK","Help me "+t.what+".","");
+    L.push("ABOUT MY SITUATION");
+    L.push("- My role: "+(role==="teacher"?"classroom teacher":"school administrator"));
+    if($('tpLevel').value!=="Not grade-specific")L.push("- Level: "+$('tpLevel').value);
+    if(val('tpArea'))L.push("- Subject or area: "+val('tpArea'));
+    L.push("- What I need: "+goal);
+    if(t.groups){
+      var c={below:num('tpBelow'),on:num('tpOn'),above:num('tpAbove')},mins=parseInt($('tpMin').value,10)||45;
+      var n=['below','on','above'].filter(function(k){return c[k]>0}).length||1;
+      L.push("- My groups: "+c.below+" students below level, "+c.on+" on level, "+c.above+" above level");
+      L.push("- Time: a "+mins+" minute block, about "+Math.floor(mins/n)+" minutes per rotation with "+n+" group"+(n>1?"s":""));
+    }
+    if(val('tpAudience'))L.push("- Audience: "+val('tpAudience'));
+    if(val('tpContext'))L.push("- Background or already tried: "+val('tpContext'));
+    if(val('tpMust'))L.push("- Must include: "+val('tpMust'));
+    L.push("","WHAT I WANT BACK");
+    t.out.forEach(function(x,i){L.push((i+1)+". "+x)});
+    L.push("","STYLE");
+    L.push("- Tone: "+$('tpTone').value);
+    L.push("- Length: "+$('tpLength').value);
+    L.push("- Use clear headings, short paragraphs and bullets so I can copy and use it right away.","");
+    L.push("RULES");
+    L.push("- Do not ask for or use real names or personal details about students, families or staff. Use placeholders such as [Student A], [Parent] or [Staff Member].");
+    L.push("- Do not diagnose or label students or staff.");
+    if(role==="teacher")L.push("- For students with an IEP or 504 plan, remind me to follow the plan and talk with my school's support team.");
+    else L.push("- This is not legal advice. Flag anything that needs legal, district or board review.");
+    L.push("- Base ideas on widely used, research-supported practices. Do not invent studies, statistics, laws or exact standard wording. If you are unsure, say so and tell me what to verify.");
+    if(t.extra)L.push("- "+t.extra);
+    L.push("- Treat everything as a draft for my professional judgment.","");
+    L.push("BEFORE YOU ANSWER","If something essential is missing, make a reasonable assumption, state it in one line at the top, and keep going. Do not stop to ask me a long list of questions.");
+    $('tpPrompt').value=L.join("\n");
+    $('tpResult').hidden=false;$('tpCopy').hidden=false;
+    $('tpResult').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function copy(){
+    var text=$('tpPrompt').value,st=$('tpStatus');
+    var ok=function(){st.textContent="Prompt copied. Paste it into your AI tool, and review the answer before using it."};
+    var fallback=function(){
+      var ta=$('tpPrompt');ta.focus();ta.select();
+      try{document.execCommand('copy');ok()}catch(e){st.textContent="Copy did not work. Select the prompt and copy it by hand."}
+    };
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,fallback)}else{fallback()}
+  }
+  $('tpRole').addEventListener('change',fillTasks);
+  $('tpTask').addEventListener('change',syncGroups);
+  $('tpBuild').addEventListener('click',build);
+  $('tpCopy').addEventListener('click',copy);
+  fillTasks();
 })();
 </script>

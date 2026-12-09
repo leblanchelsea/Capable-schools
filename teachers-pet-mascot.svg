@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 150 680 700" width="680" height="700">
+  <defs>
+    <radialGradient id="fur" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#6b3d2b"/><stop offset="1" stop-color="#43251a"/></radialGradient>
+    <radialGradient id="ear" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#5a3223"/><stop offset="1" stop-color="#3a2016"/></radialGradient>
+  </defs>
+  <g transform="translate(0,-38)"><!-- body -->
+  <path d="M250 640 C230 760 250 820 400 826 C550 820 570 760 550 640 C520 585 280 585 250 640Z" fill="url(#fur)"/>
+  <path d="M360 610 C350 700 360 780 400 800 C440 780 450 700 440 610Z" fill="#f6ede0"/>
+  <ellipse cx="300" cy="810" rx="52" ry="26" fill="#43251a"/><ellipse cx="500" cy="810" rx="52" ry="26" fill="#43251a"/>
+  <ellipse cx="300" cy="814" rx="34" ry="14" fill="#c98a4b"/><ellipse cx="500" cy="814" rx="34" ry="14" fill="#c98a4b"/>
+  <!-- collar -->
+  <path d="M278 600 C340 640 460 640 522 600 L530 632 C460 676 340 676 270 632Z" fill="#7f9470"/>
+  <circle cx="400" cy="668" r="20" fill="#d4ac4e" stroke="#a8842f" stroke-width="4"/>
+  <path d="M392 668h16M400 660v16" stroke="#a8842f" stroke-width="3" stroke-linecap="round"/>
+  </g><!-- ears -->
+  <g>
+    <path d="M232 250 C130 270 90 400 130 520 C160 590 230 580 255 520 C285 440 290 330 232 250Z" fill="url(#ear)"/>
+    <path d="M568 250 C670 270 710 400 670 520 C640 590 570 580 545 520 C515 440 510 330 568 250Z" fill="url(#ear)"/>
+    <g fill="none" stroke="#7a4a35" stroke-width="9" stroke-linecap="round" opacity=".85">
+      <path d="M170 330c25-10 40 10 25 28"/><path d="M150 410c28-12 46 10 30 30"/><path d="M180 490c24-8 38 12 22 28"/><path d="M220 380c18-8 30 8 18 22"/>
+      <path d="M630 330c-25-10-40 10-25 28"/><path d="M650 410c-28-12-46 10-30 30"/><path d="M620 490c-24-8-38 12-22 28"/><path d="M580 380c-18-8-30 8-18 22"/>
+    </g>
+  </g>
+  <!-- head -->
+  <ellipse cx="400" cy="380" rx="200" ry="185" fill="url(#fur)"/>
+  <g fill="none" stroke="#7a4a35" stroke-width="8" stroke-linecap="round" opacity=".8">
+    <path d="M300 215c22-14 44-4 50 14"/><path d="M390 190c22-10 44 0 48 18"/><path d="M450 215c20-12 40-2 44 14"/>
+  </g>
+  <!-- tan cheeks and muzzle -->
+  <ellipse cx="300" cy="470" rx="95" ry="80" fill="#c98a4b"/><ellipse cx="500" cy="470" rx="95" ry="80" fill="#c98a4b"/>
+  <ellipse cx="400" cy="490" rx="100" ry="82" fill="#d9a066"/>
+  <path d="M385 260 C380 330 372 400 366 470 L434 470 C428 400 420 330 415 260Z" fill="#f6ede0" opacity=".95"/>
+  <ellipse cx="400" cy="505" rx="70" ry="52" fill="#f6ede0"/>
+  <!-- brows -->
+  <ellipse cx="318" cy="292" rx="42" ry="22" transform="rotate(14 318 292)" fill="#d9a066"/>
+  <ellipse cx="482" cy="292" rx="42" ry="22" transform="rotate(-14 482 292)" fill="#d9a066"/>
+  <!-- eyes -->
+  <circle cx="322" cy="352" r="26" fill="#1c0f0a"/><circle cx="478" cy="352" r="26" fill="#1c0f0a"/>
+  <circle cx="332" cy="342" r="9" fill="#fff"/><circle cx="488" cy="342" r="9" fill="#fff"/>
+  <circle cx="314" cy="364" r="4" fill="#fff" opacity=".7"/><circle cx="470" cy="364" r="4" fill="#fff" opacity=".7"/>
+  <!-- nose and mouth -->
+  <path d="M360 452 C360 432 440 432 440 452 C440 478 414 492 400 492 C386 492 360 478 360 452Z" fill="#2b1810"/>
+  <ellipse cx="385" cy="448" rx="13" ry="6" fill="#fff" opacity=".35"/>
+  <path d="M400 492 V522" stroke="#2b1810" stroke-width="6" stroke-linecap="round"/>
+  <path d="M350 528 C375 560 425 560 450 528" fill="none" stroke="#2b1810" stroke-width="6" stroke-linecap="round"/>
+  <path d="M385 548 C388 590 412 590 415 548Z" fill="#e8748a" stroke="#2b1810" stroke-width="4"/>
+  <!-- glasses -->
+  <g fill="#ffffff" fill-opacity=".06" stroke="#232323" stroke-width="11">
+    <circle cx="322" cy="352" r="64"/><circle cx="478" cy="352" r="64"/>
+  </g>
+  <path d="M386 346 Q400 332 414 346" fill="none" stroke="#232323" stroke-width="11" stroke-linecap="round"/>
+  <path d="M258 340 L205 322 M542 340 L595 322" stroke="#232323" stroke-width="11" stroke-linecap="round"/>
+  <path d="M290 318 a46 46 0 0 1 28 -16" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <path d="M446 318 a46 46 0 0 1 28 -16" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+</svg>
