@@ -1,126 +1,12 @@
-<title>Capable Schools</title>
-<meta name="claude:search" content="One-page website for Capable Schools, a remote operations and AI systems consulting business for small schools and learning centers in Louisiana and the Gulf South. Sage green and cream farmhouse styling with a schoolhouse badge. Sections cover services, packages, how it works, about and booking a free call.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capable Schools | Operations and AI Systems for Small Schools</title><meta name="description" content="Capable Schools builds simple systems and AI tools for small schools and learning centers in Louisiana and the Gulf South. Remote, flat-fee, built by a school administrator.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Gelasio:wght@600;700&family=Qwitcher+Grypen:wght@700&display=swap" rel="stylesheet">
-<style>
-/* Layout: one centered column on cream. Sage hero band, then plain sections divided by gold rules. Single look by choice. */
-:root{
-  --cream:#F6EEDF; --paper:#FBF6EA; --sage:#7A8C68; --deep:#2F3D28; --leaf:#46603B; --gold:#D9A441; --line:#D8C4A3; --muted:#4F5A44;
-  --script:"Qwitcher Grypen","Sacramento",cursive; --serif:"Crimson Text",Georgia,serif; --label:"Gelasio",Georgia,serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-body{background:var(--cream);color:var(--deep);font-family:var(--serif);font-size:1.2rem;line-height:1.55;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
-.col{max-width:880px;margin:0 auto}
-a{color:var(--leaf)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-header.nav{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;padding:18px 0;font:700 .78rem var(--label);letter-spacing:.16em;text-transform:uppercase}
-header.nav a{text-decoration:none;color:var(--leaf)}
-.hero{text-align:center;padding:24px 0 52px;display:flex;flex-direction:column;align-items:center}
-.hero svg{width:min(200px,50vw);height:auto}
-.hero h1{font:700 clamp(3.6rem,15vw,7rem)/1 var(--script);margin:6px 0 0;color:var(--deep)}
-.rule{width:72px;height:4px;background:var(--gold);border-radius:2px;margin:18px auto}
-.kicker{font:700 .8rem var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--leaf);margin:0 0 10px}
-.tag{font-style:italic;font-size:clamp(1rem,4.2vw,1.5rem);color:var(--muted);margin:0 0 26px;white-space:nowrap}
-.btn{display:inline-block;background:var(--sage);color:#fff;font:700 .9rem var(--label);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:15px 26px;border-radius:6px}
-.btn:hover{background:var(--leaf)}
-section{padding:46px 0;border-top:2px solid var(--line)}
-h2{font:700 clamp(1.5rem,5vw,2rem)/1.2 var(--label);margin:0 0 14px;text-wrap:balance}
-p{margin:0 0 14px;max-width:65ch}
-ul.do{margin:0;padding:0;list-style:none;display:grid;gap:12px;max-width:65ch}
-ul.do li{padding-left:30px;position:relative}
-ul.do li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border-left:3px solid var(--gold);border-bottom:3px solid var(--gold);transform:rotate(-45deg)}
-.small{font-size:1rem;color:var(--muted)}
-.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px;margin-top:20px}
-.card{background:var(--paper);border:2px solid var(--line);border-radius:8px;padding:20px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.card h3{font:700 1.05rem/1.25 var(--label);margin:0}
-.card .price{font:700 1.7rem var(--label);color:var(--leaf)}
-.card .len{font-size:.95rem;color:var(--muted);margin:0}
-.card p{font-size:1.05rem;margin:0}
-.steps{display:grid;gap:18px;margin:18px 0 0;padding:0;list-style:none;counter-reset:s}
-.steps li{padding-left:50px;position:relative;max-width:65ch}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--sage);color:#fff;font:700 1rem/34px var(--label);text-align:center}
-.steps b{font-family:var(--label)}
-.contact{text-align:center}
-.contact p{margin-left:auto;margin-right:auto}
-
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.card{transition:transform .18s ease,border-color .18s ease}
-.card:hover{transform:translateY(-3px);border-color:var(--sage)}
-.btn{transition:background .15s ease,transform .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.quiz{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:18px}
-@media (max-width:760px){.quiz{grid-template-columns:minmax(0,1fr)}}
-.sliders{display:grid;gap:20px}
-.q label{display:flex;justify-content:space-between;gap:12px;font:700 .95rem/1.3 var(--label);margin-bottom:6px}
-.q output{font-variant-numeric:tabular-nums;color:var(--leaf);white-space:nowrap}
-.q input[type=range]{width:100%;accent-color:var(--sage);height:28px;margin:0}
-.result{background:var(--sage);color:#fff;border-radius:10px;padding:26px 22px;position:sticky;top:12px;min-width:0}
-.result .eyebrow{font:700 .75rem var(--label);letter-spacing:.18em;text-transform:uppercase;opacity:.9;margin:0 0 6px}
-.result .big{font:700 clamp(2.4rem,9vw,3.4rem)/1.05 var(--label);margin:0 0 6px;font-variant-numeric:tabular-nums}
-.result .yr{font-size:1.15rem;margin:0 0 16px}
-.result .fine{font-size:.9rem;opacity:.95;margin:14px 0 0;line-height:1.4}
-.result .btn{background:#fff;color:var(--deep)}
-.result .btn:hover{background:var(--cream)}
-.bar{height:10px;border-radius:5px;background:rgba(255,255,255,.28);overflow:hidden;margin:0 0 16px}
-.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .35s ease}
-
-.arts{display:grid;gap:12px;margin-top:18px}
-details.art{background:var(--paper);border:2px solid var(--line);border-radius:8px;transition:border-color .18s ease}
-details.art[open]{border-color:var(--sage)}
-details.art summary{cursor:pointer;list-style:none;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px;font:700 1.05rem/1.3 var(--label)}
-details.art summary::-webkit-details-marker{display:none}
-details.art summary::after{content:"+";font:700 1.6rem/1 var(--label);color:var(--sage);flex:none}
-details.art[open] summary::after{content:"\2212"}
-details.art .body{padding:0 18px 18px}
-details.art .body p,details.art .body li{font-size:1.1rem;max-width:62ch}
-details.art .body ul,details.art .body ol{margin:0 0 14px;padding-left:22px;display:grid;gap:6px}
-.min{font:600 .8rem var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-top:2px}
-
-.ed-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:18px}
-.ed-form label{display:grid;gap:5px;font:700 .9rem/1.3 var(--label)}
-.ed-form input,.ed-form select{font:400 1.05rem var(--serif);padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--paper);color:var(--deep);width:100%;min-width:0}
-.ed-form .wide{grid-column:1/-1}
-.ed-form small{font:400 .85rem var(--serif);color:var(--muted)}
-.ed-note{background:var(--paper);border:2px solid var(--gold);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:1.05rem}
-.ed-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.ed-btns button.btn{border:0;cursor:pointer}
-.ed-btns button.alt{background:transparent;color:var(--leaf);border:2px solid var(--sage)}
-.ed-btns button.alt:hover{background:var(--sage);color:#fff}
-.ed-out{margin-top:24px;display:grid;gap:18px}
-.ed-out[hidden]{display:none}
-.ed-out h3{font:700 1.15rem var(--label);margin:0 0 8px}
-.ed-block{background:var(--paper);border:2px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
-.ed-block ul{margin:0;padding-left:22px;display:grid;gap:6px}
-.ed-block li,.ed-block p{font-size:1.08rem;max-width:68ch}
-.ed-block p{margin:0 0 8px}
-.ed-table{width:100%;border-collapse:collapse;font-size:1rem}
-.ed-table th,.ed-table td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-.ed-table th{background:var(--cream);font-family:var(--label);font-size:.85rem}
-.ed-scroll{overflow-x:auto}
-.ed-status{font-size:.95rem;color:var(--leaf);min-height:1.4em;margin:8px 0 0}
-
-.tp-head{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.tp-head img{width:260px;max-width:100%;height:auto;flex:none;mix-blend-mode:multiply;border-radius:14px}
-.tp-head>div{flex:1 1 280px;min-width:0}
-.tp-tag{font:italic 1.35rem var(--serif);color:var(--leaf);margin:-4px 0 10px}
-.ed-form textarea{font:400 1.05rem var(--serif);padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--paper);color:var(--deep);width:100%;min-width:0;resize:vertical}
-.ed-groups{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:16px;border:2px dashed var(--line);border-radius:8px;padding:14px}
-.ed-groups[hidden]{display:none}
-.tp-prompt{width:100%;min-height:340px;font:400 .98rem/1.5 ui-monospace,Menlo,Consolas,monospace;padding:14px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--deep)}
-.tp-tips{margin:12px 0 0;padding-left:22px;display:grid;gap:6px}
-footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;font-size:.95rem;color:var(--muted)}
-</style>
-<div class="col">
-<header class="nav">
-  <a href="#quiz">Time calculator</a><a href="#services">Services</a><a href="#teacherspet">Teacher's Pet</a><a href="#free">Free for educators</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
-</header>
-
-<div class="hero">
-  <svg viewBox="0 0 200 200" role="img" aria-label="Capable Schools badge: a schoolhouse with a heart in the bell tower and a check mark on the door">
+<link rel="stylesheet" href="styles.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap topbar"><a class="brand" href="index.html"><svg viewBox="0 0 200 200" aria-hidden="true">
     <circle cx="100" cy="100" r="94" fill="#7A8C68"/>
     <circle cx="100" cy="100" r="85" fill="none" stroke="#F6EEDF" stroke-width="2"/>
     <path d="M48 154 C40 140 41 124 50 114 C55 128 55 142 48 154 Z" fill="#B9C6A8"/>
@@ -135,309 +21,57 @@ footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;fo
     <path d="M86 156 V132 a14 14 0 0 1 28 0 V156 Z" fill="#4E6340"/>
     <path d="M93 140 l6 7 l11 -14" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M52 160 Q100 178 148 160" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round"/>
-  </svg>
-  <h1>Capable Schools</h1>
-  <div class="rule"></div>
-  <p class="kicker">Operations &amp; AI Systems for School Leaders</p>
-  <p class="tag">You run the school. We run the systems behind it.</p>
-  <a class="btn" href="#contact">Book a free call</a>
-  <p class="small" style="margin:16px 0 0"><a href="#quiz">Or see how many hours you could get back</a></p>
-</div>
-
-<section id="quiz">
-  <h2>How many hours could you get back?</h2>
-  <p>Slide each one to the hours your office spends on it in a typical week. You'll see a rough estimate of what simpler systems and AI tools could free up.</p>
-  <div class="quiz">
-    <div class="sliders">
-      <div class="q"><label for="q1">Parent emails, calls and newsletters <output id="o1"></output></label><input id="q1" type="range" min="0" max="15" step="0.5" value="3"></div>
-      <div class="q"><label for="q2">Scheduling, coverage and calendars <output id="o2"></output></label><input id="q2" type="range" min="0" max="15" step="0.5" value="3"></div>
-      <div class="q"><label for="q3">Staff onboarding and training <output id="o3"></output></label><input id="q3" type="range" min="0" max="15" step="0.5" value="3"></div>
-      <div class="q"><label for="q4">Payroll prep, reports and records <output id="o4"></output></label><input id="q4" type="range" min="0" max="15" step="0.5" value="3"></div>
-      <div class="q"><label for="q5">Compliance and documentation <output id="o5"></output></label><input id="q5" type="range" min="0" max="15" step="0.5" value="3"></div>
-    </div>
-    <div class="result" aria-live="polite">
-      <p class="eyebrow">Your estimate</p>
-      <p class="big" id="big">&nbsp;</p>
-      <p class="yr" id="yr">&nbsp;</p>
-      <div class="bar" aria-hidden="true"><i id="fill"></i></div>
-      <a class="btn" href="https://calendly.com/leblanchelsea/30min">Find out where yours is hiding</a>
-      <p class="fine" id="fine">This is a rough estimate, not a promise. It assumes simpler systems and AI tools can save about 25% to 50% of the time spent on repeat admin tasks, over a 36-week school year. Real results depend on your school.</p>
-    </div>
-  </div>
-</section>
-
-<section id="services">
-  <h2>Less scrambling. More time for students.</h2>
-  <p>Small schools and learning centers lose hours every week to scheduling, staff onboarding, parent communication, payroll prep and compliance paperwork. Capable Schools builds simple systems your team will actually use, with AI tools where they save time. All work is remote.</p>
-  <ul class="do">
-    <li>Streamline admin, payroll prep and reporting</li>
-    <li>Set up AI workflows for parent communication, scheduling and documentation</li>
-    <li>Build staff onboarding and training systems</li>
-    <li>Set up PBIS and school culture structures</li>
-    <li>Organize special education compliance workflows</li>
-    <li>Find and apply for funding: grant research, applications and fundraising plans</li>
-  </ul>
-  <p class="small" style="margin-top:14px">Funding work is a flat fee, never a percentage of a grant, and no one can guarantee a grant will be awarded. Compliance work covers organization and paperwork flow only. It is not legal advice.</p>
-  <p style="margin-top:14px"><b style="font-family:var(--label)">Who it's for:</b> small private schools, early learning centers, tutoring companies and special education agencies in Louisiana and the Gulf South.</p>
-</section>
-
-<section id="teacherspet">
-  <div class="tp-head">
-    <img src="teachers-pet-mascot-v2.jpg" alt="Illustration of a curly chocolate puppy with tan brows and round glasses resting on a stack of books, the Teacher's Pet mascot" width="260" height="260">
-    <div>
-      <h2>Teacher's Pet</h2>
-      <p class="tp-tag">for when your educator brain is &ldquo;woofed&rdquo;</p>
-      <p>A free prompt builder for teachers and school leaders. Pick your role and task, answer a few quick questions, and get a detailed, ready-to-paste prompt for any AI tool. Nothing you type leaves your device.</p>
-    </div>
-  </div>
-  <div class="ed-note"><b>Privacy:</b> Describe the situation, not the people. Do not type student, family or staff names or other personal information. Anything an AI gives you is a draft for your professional judgment. It does not replace IEPs, 504 plans, legal review or your school's policies.</div>
-  <form class="ed-form" id="tpForm" onsubmit="return false">
-    <label for="tpRole">I am a<select id="tpRole"><option value="teacher">Teacher</option><option value="admin">School administrator or leader</option></select></label>
-    <label for="tpTask">I need help to<select id="tpTask"></select></label>
-    <label for="tpLevel">Grade level<select id="tpLevel"><option>Not grade-specific</option><option>Pre-K</option><option>Kindergarten</option><option>1st grade</option><option>2nd grade</option><option>3rd grade</option><option>4th grade</option><option>5th grade</option><option>6th grade</option><option>7th grade</option><option>8th grade</option><option>High school</option><option>Staff or adults</option></select></label>
-    <label for="tpArea">Subject or area<input id="tpArea" type="text" maxlength="100" placeholder="Example: 3rd grade math, or staff communication"></label>
-    <label class="wide" for="tpGoal">What do you need? Say it in plain words<textarea id="tpGoal" rows="3" maxlength="600" placeholder="Example: students keep mixing up numerators and denominators when comparing fractions"></textarea><small>The more specific you are, the better the prompt. No names.</small></label>
-    <div class="ed-groups" id="tpGroups" hidden>
-      <label for="tpBelow">Students below level<input id="tpBelow" type="number" min="0" max="60" value="6"></label>
-      <label for="tpOn">Students on level<input id="tpOn" type="number" min="0" max="60" value="12"></label>
-      <label for="tpAbove">Students above level<input id="tpAbove" type="number" min="0" max="60" value="4"></label>
-      <label for="tpMin">Minutes for the block<input id="tpMin" type="number" min="15" max="180" step="5" value="45"></label>
-    </div>
-    <label for="tpAudience">Who will read or use it? (optional)<input id="tpAudience" type="text" maxlength="100" placeholder="Example: families, my staff, my students"></label>
-    <label for="tpTone">Tone<select id="tpTone"><option>Warm and professional</option><option>Direct and concise</option><option>Encouraging</option><option>Formal</option><option>Friendly and casual</option></select></label>
-    <label for="tpLength">Length<select id="tpLength"><option>Short and quick to use</option><option selected>Medium</option><option>Detailed</option></select></label>
-    <label for="tpMust">Must include (optional)<input id="tpMust" type="text" maxlength="160" placeholder="Example: a vocabulary list, a deadline"></label>
-    <label class="wide" for="tpContext">Background or what you've already tried (optional)<input id="tpContext" type="text" maxlength="200" placeholder="Example: whole-class reteach, number lines, tight on time"></label>
-  </form>
-  <div class="ed-btns">
-    <button type="button" class="btn" id="tpBuild">Build my prompt</button>
-    <button type="button" class="btn alt" id="tpCopy" hidden>Copy prompt</button>
-  </div>
-  <p class="ed-status" id="tpStatus" aria-live="polite"></p>
-  <div class="ed-out" id="tpResult" hidden>
-    <div class="ed-block">
-      <h3>Your prompt</h3>
-      <textarea class="tp-prompt" id="tpPrompt" readonly aria-label="Your generated prompt"></textarea>
-      <h3 style="margin-top:16px">How to use it</h3>
-      <ul class="tp-tips">
-        <li>Paste it into Gemini, ChatGPT, Claude or any AI tool you already use.</li>
-        <li>Read the answer and edit it. Replace any placeholders like [Student A] yourself.</li>
-        <li>Follow up with &ldquo;make it shorter,&rdquo; &ldquo;simpler for grade 2,&rdquo; or &ldquo;give me a second version.&rdquo;</li>
-        <li>Check facts, standards and policies against your own sources.</li>
-      </ul>
-      <p style="margin-top:12px">Made by Capable Schools.</p>
-    </div>
-  </div>
-</section>
-
-<section id="free">
-  <h2>Free for educators</h2>
-  <p>We are all overworked, and most of us are underpaid. These short guides are free for anyone who works in education. Take what helps and pass it on.</p>
-  <div class="arts">
-    <details class="art"><summary><span>How to leave work at work<span class="min">3 minute read</span></span></summary><div class="body">
-      <p>The workday does not end by itself. You have to end it. Try a 10-minute shutdown before you leave.</p>
-      <ol>
-        <li><b>Write down what is still open.</b> Put every loose end on one list so your brain can stop holding it.</li>
-        <li><b>Pick tomorrow's top three.</b> Only three. Everything else can wait.</li>
-        <li><b>Clear your desk and close your tabs.</b> A clear surface tells you the day is done.</li>
-        <li><b>Say a closing line out loud.</b> Something like "That's enough for today."</li>
-      </ol>
-      <p>Then set one rule for after hours. For example, no work email on your phone after 6 p.m., or a separate folder you only check at 7 a.m. Rules like these are easier to keep than promises to yourself.</p>
-    </div></details>
-    <details class="art"><summary><span>The Friday reset: 15 minutes that make Monday easier<span class="min">3 minute read</span></span></summary><div class="body">
-      <p>Monday feels heavy when Friday ended in a rush. A short reset helps you start the week lighter.</p>
-      <ul>
-        <li>Clear your inbox of anything you can answer in two minutes.</li>
-        <li>Write the three most important things for next week on a sticky note.</li>
-        <li>Check the calendar for the coming week. Look for deadlines and meetings that need prep.</li>
-        <li>Tidy your workspace and take home only what you will actually use.</li>
-        <li>Pick one thing to look forward to this weekend, and write that down too.</li>
-      </ul>
-      <p>You are not trying to finish everything. You are trying to leave a clear note for the person who shows up Monday, which is you.</p>
-    </div></details>
-    <details class="art"><summary><span>Self-care for people who run on caring for others<span class="min">4 minute read</span></span></summary><div class="body">
-      <p>Self-care is not a spa day you earn after everything else is done. For educators, it is mostly small, dull habits that protect your energy.</p>
-      <ul>
-        <li><b>Eat lunch away from your desk.</b> Even ten minutes counts.</li>
-        <li><b>Protect one thing each week</b> that is only for you, like a walk, a class, church, or coffee with a friend. Put it on the calendar like a meeting.</li>
-        <li><b>Stop answering everything right away.</b> Not every message is an emergency.</li>
-        <li><b>Ask for one specific kind of help.</b> "Can you cover my duty on Thursday?" is easier to say yes to than "I'm overwhelmed."</li>
-        <li><b>Notice what is too much.</b> Long-term exhaustion, dread or feeling numb are worth talking to a doctor or counselor about.</li>
-      </ul>
-      <p>If you are in crisis or thinking about hurting yourself, call or text 988, the Suicide and Crisis Lifeline in the U.S.</p>
-    </div></details>
-    <details class="art"><summary><span>How to say "not yet" without burning bridges<span class="min">3 minute read</span></span></summary><div class="body">
-      <p>Leaders get asked for everything. A flat "no" can feel harsh and a quick "yes" costs you your evenings. Try these in between.</p>
-      <ul>
-        <li><b>"I can do that by Friday, not today."</b> Give a real date.</li>
-        <li><b>"Here is what is on my plate. What should come off?"</b> This makes the trade-off visible.</li>
-        <li><b>"I can't take this on, but here is who might."</b> Pointing to another person is still help.</li>
-        <li><b>"Let me check and get back to you tomorrow."</b> You are allowed to think first.</li>
-      </ul>
-      <p>Keep it short. A long explanation invites an argument, and a clear answer respects everyone's time.</p>
-    </div></details>
-    <details class="art"><summary><span>Dig out of an overflowing inbox in 20 minutes<span class="min">3 minute read</span></span></summary><div class="body">
-      <p>When the inbox or the text thread feels hopeless, you do not need to read everything. You need a plan.</p>
-      <ol>
-        <li><b>Set a timer for 20 minutes.</b> You are done when it rings.</li>
-        <li><b>Sort the newest first.</b> Old messages that mattered have usually come back.</li>
-        <li><b>Reply to anything that takes under two minutes.</b></li>
-        <li><b>Move anything that needs real work into one folder or list</b> and schedule time for it.</li>
-        <li><b>Archive the rest.</b> If it was important, someone will write again.</li>
-      </ol>
-      <p>Then change one thing so it doesn't pile up again, such as turning off notifications or setting two check times a day.</p>
-    </div></details>
-  </div>
-  <p class="small" style="margin-top:16px">These guides are general tips, not medical or legal advice.</p>
-</section>
-
-<section id="packages">
-  <h2>Packages</h2>
-  <p>Start with a clear picture of where the time goes, then build only what you need.</p>
-  <div class="pk">
-    <div class="card"><h3>Systems Audit</h3><div class="price">$950</div><p class="len">2 weeks, flat fee</p><p>Written findings and a 90-day roadmap.</p></div>
-    <div class="card"><h3>AI Workflow Setup</h3><div class="price">$1,500</div><p class="len">3-4 weeks, flat fee</p><p>2-3 automated workflows, documented, with your staff trained.</p></div>
-    <div class="card"><h3>Monthly Support, 10 hrs</h3><div class="price">$850</div><p class="len">per month</p><p>Remote operations help and a monthly summary.</p></div>
-    <div class="card"><h3>Monthly Support, 20 hrs</h3><div class="price">$1,500</div><p class="len">per month</p><p>The same support with more hours.</p></div>
-    <div class="card"><h3>Funding Support</h3><div class="price">Custom quote</div><p class="len">per project</p><p>Funding-needs worksheet, a list of funders to check, and grant application writing. No guarantee of funding.</p></div>
-  </div>
-</section>
-
-<section id="how">
-  <h2>How it works</h2>
-  <ol class="steps">
-    <li><b>Free call.</b> We talk through your week and find the biggest time drain. No pitch deck, no pressure.</li>
-    <li><b>Systems Audit.</b> I review how your office runs and send you written findings and a 90-day roadmap.</li>
-    <li><b>Build and support.</b> We set up the workflows, train your team, and check in each month on what to improve next.</li>
-  </ol>
-</section>
-
-<section id="about">
-  <h2>About Capable Schools</h2>
-  <p>Chelsea LeBlanc is a Louisiana educator and school administrator who has led operations, curriculum, PBIS, staff development and payroll for schools serving 200 to 350 students.</p>
-  <p>She started Capable Schools to help school leaders replace scattered to-do lists and last-minute emergencies with simple systems and AI tools their teams will actually use. Her approach puts relationships first, because the right structure gives leaders their time back.</p>
-</section>
-
-<section id="contact" class="contact">
-  <h2>Ready to find your biggest time drain?</h2>
-  <p>Book a free call. Bring your busiest week and we'll start there.</p>
-  <p><a class="btn" href="https://calendly.com/leblanchelsea/30min">Book a free call</a></p>
-  <p class="small">Or email Chelsea directly: <a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></p>
-</section>
-
-<footer>&copy; 2026 Capable Schools &middot; Jarreau, Louisiana &middot; Remote across Louisiana and the Gulf South</footer>
-</div>
-<script>
-(function(){
-  var ids=[1,2,3,4,5],LOW=0.25,HIGH=0.5,WEEKS=36;
-  function fmt(n){var r=Math.round(n*2)/2;return (r%1===0)?String(r):r.toFixed(1)}
-  function upd(){
-    var t=0;
-    ids.forEach(function(i){var v=parseFloat(document.getElementById('q'+i).value)||0;t+=v;document.getElementById('o'+i).textContent=fmt(v)+' hrs/wk'});
-    var big=document.getElementById('big'),yr=document.getElementById('yr'),fill=document.getElementById('fill');
-    if(t<=0){big.textContent='Slide to start';yr.textContent='Add the hours your office spends each week.';fill.style.width='0';return}
-    var lo=t*LOW,hi=t*HIGH;
-    big.textContent=fmt(lo)+' to '+fmt(hi)+' hrs a week';
-    yr.textContent='About '+Math.round(lo*WEEKS)+' to '+Math.round(hi*WEEKS)+' hours over a school year, out of '+fmt(t)+' hours a week now.';
-    fill.style.width=Math.min(100,HIGH*100)+'%';
-  }
-  ids.forEach(function(i){document.getElementById('q'+i).addEventListener('input',upd)});
-  upd();
-})();
-</script>
-<script>
-(function(){
-  var $=function(id){return document.getElementById(id)};
-  var PERSONA={
-    teacher:"an experienced, practical K-12 instructional coach and curriculum specialist who helps busy classroom teachers",
-    admin:"an experienced school administrator and operations consultant who helps busy school leaders"
-  };
-  var TASKS={
-    teacher:[
-      {id:"lesson",label:"plan a lesson",what:"plan a lesson",out:["A clear learning objective in student-friendly words","Materials needed","A short warm-up","Direct instruction or modeling, step by step","Guided practice","Independent practice","A quick check for understanding","Ways to support students who struggle and extend students who are ready","An exit ticket","Suggested time for each part"]},
-      {id:"smallgroup",label:"plan small groups, differentiation or intervention",what:"plan differentiated small-group instruction and intervention",groups:true,out:["A quick 3 to 5 item check to confirm who belongs in each group","A rotation schedule with times for each group","A short mini-lesson for each group, with an example","A task for each non-teacher station that students can do without me","A day-by-day plan for the next 5 days that includes a way to monitor progress","What to try if a group is still stuck, including going back one prerequisite skill"]},
-      {id:"intervention",label:"close a skill gap with a reteach or intervention plan",what:"plan a reteach or academic intervention for a skill gap",out:["The prerequisite skills to check first, working backward","A 4 to 6 week plan with a weekly focus","Short daily activities of 10 to 20 minutes","How to monitor progress each week","Clear signs a student is ready to move on","When to bring in my school's support team"]},
-      {id:"feedback",label:"give feedback on student work",what:"give effective feedback on student work",out:["A simple feedback framework: one strength, one next step, one question","Sentence stems I can reuse","Two or three examples of specific, kind feedback for different performance levels","A 2-minute conference script","A fast way to give feedback to a whole class when time is short"],extra:"I will not paste student names or full student work. Ask me to describe the work or criteria if you need more."},
-      {id:"rubric",label:"build a rubric or checklist",what:"create a rubric and checklist",out:["A 4-level rubric in a table with clear criteria","A student-friendly version in kid language","A short checklist students can use before turning work in","One example of each level"]},
-      {id:"assessment",label:"create a quick quiz or assessment",what:"create a quick assessment",out:["A mix of question types","An answer key","A short scoring guide","What each missed question tells me about what to reteach"]},
-      {id:"family",label:"write a message to families",what:"write a message to families",out:["A clear subject line","A short, warm message of 120 to 180 words","One clear call to action","A second, shorter version for a text or app message"]},
-      {id:"update",label:"write a class newsletter or update",what:"write a class newsletter or weekly update",out:["A catchy title","Short sections for what we learned, what is coming up and reminders","A friendly closing","A version I can paste into an app or email"]}
-    ],
-    admin:[
-      {id:"memo",label:"write a staff memo or announcement",what:"write a staff memo or announcement",out:["A clear subject line","A short opening that says what this is and why it matters","The key details in bullets: what, who, when, what staff must do","A supportive, respectful close","A one-sentence version for a quick message"]},
-      {id:"familycomm",label:"write a family or community communication",what:"write a communication to families or the community",out:["A clear subject line","A calm, clear message of 150 to 250 words","The next step families should take, if any","A shorter text-message version","A short list of questions families might ask and suggested answers"]},
-      {id:"agenda",label:"plan a meeting agenda",what:"plan a meeting agenda",out:["The meeting purpose and desired outcomes","A timed agenda","Who leads each item","A short list of decisions to make","A follow-up message with action items and owners"]},
-      {id:"policy",label:"draft a policy or handbook section",what:"draft a policy or handbook section",out:["A plain-language draft with headings","The purpose, who it applies to, and the procedure in steps","Questions my leadership team should decide before adopting it","A list of anything that needs legal or district review"]},
-      {id:"schedule",label:"build a schedule, duty or coverage plan",what:"plan a schedule, duty or coverage plan",out:["A proposed schedule in a table","Notes on conflicts and tight spots","A fair way to rotate duties","A short message to staff explaining the plan"]},
-      {id:"pd",label:"plan a staff training or PD session",what:"plan a staff professional development session",out:["Learning goals for staff","A timed agenda","An opening activity and a practice activity","A way to check what staff learned","A follow-up plan for the next 4 weeks"]},
-      {id:"observe",label:"prepare walkthrough or observation feedback",what:"prepare supportive classroom walkthrough or observation feedback",out:["A simple feedback structure: strength, question, next step","Sample wording that is specific and kind","A short coaching conversation script","A follow-up plan"],extra:"I will not name any teacher or student."},
-      {id:"grant",label:"outline a grant narrative or funding request",what:"outline a grant narrative or funding request",out:["A statement of need written in plain language","Goals and measurable outcomes","Activities and a timeline","A simple evaluation plan","A list of facts and numbers I must fill in myself"]}
-    ]
-  };
-  function el(tag,text){var e=document.createElement(tag);if(text!=null)e.textContent=text;return e}
-  function current(){var list=TASKS[$('tpRole').value];for(var i=0;i<list.length;i++){if(list[i].id===$('tpTask').value)return list[i]}return list[0]}
-  function fillTasks(){
-    var list=TASKS[$('tpRole').value],sel=$('tpTask');
-    sel.textContent="";
-    list.forEach(function(t){var o=el('option',t.label);o.value=t.id;sel.appendChild(o)});
-    syncGroups();
-  }
-  function syncGroups(){$('tpGroups').hidden=!current().groups}
-  function num(id){var v=parseInt($(id).value,10);return isNaN(v)||v<0?0:v}
-  function val(id){return $(id).value.trim()}
-  function build(){
-    var goal=val('tpGoal'),status=$('tpStatus');
-    if(!goal){status.textContent="Tell me what you need in the box above, and I will build the prompt.";$('tpResult').hidden=true;$('tpCopy').hidden=true;$('tpGoal').focus();return}
-    status.textContent="";
-    var role=$('tpRole').value,t=current(),L=[];
-    L.push("You are "+PERSONA[role]+".","");
-    L.push("TASK","Help me "+t.what+".","");
-    L.push("ABOUT MY SITUATION");
-    L.push("- My role: "+(role==="teacher"?"classroom teacher":"school administrator"));
-    if($('tpLevel').value!=="Not grade-specific")L.push("- Level: "+$('tpLevel').value);
-    if(val('tpArea'))L.push("- Subject or area: "+val('tpArea'));
-    L.push("- What I need: "+goal);
-    if(t.groups){
-      var c={below:num('tpBelow'),on:num('tpOn'),above:num('tpAbove')},mins=parseInt($('tpMin').value,10)||45;
-      var n=['below','on','above'].filter(function(k){return c[k]>0}).length||1;
-      L.push("- My groups: "+c.below+" students below level, "+c.on+" on level, "+c.above+" above level");
-      L.push("- Time: a "+mins+" minute block, about "+Math.floor(mins/n)+" minutes per rotation with "+n+" group"+(n>1?"s":""));
-    }
-    if(val('tpAudience'))L.push("- Audience: "+val('tpAudience'));
-    if(val('tpContext'))L.push("- Background or already tried: "+val('tpContext'));
-    if(val('tpMust'))L.push("- Must include: "+val('tpMust'));
-    L.push("","WHAT I WANT BACK");
-    t.out.forEach(function(x,i){L.push((i+1)+". "+x)});
-    L.push("","STYLE");
-    L.push("- Tone: "+$('tpTone').value);
-    L.push("- Length: "+$('tpLength').value);
-    L.push("- Use clear headings, short paragraphs and bullets so I can copy and use it right away.","");
-    L.push("RULES");
-    L.push("- Do not ask for or use real names or personal details about students, families or staff. Use placeholders such as [Student A], [Parent] or [Staff Member].");
-    L.push("- Do not diagnose or label students or staff.");
-    if(role==="teacher")L.push("- For students with an IEP or 504 plan, remind me to follow the plan and talk with my school's support team.");
-    else L.push("- This is not legal advice. Flag anything that needs legal, district or board review.");
-    L.push("- Base ideas on widely used, research-supported practices. Do not invent studies, statistics, laws or exact standard wording. If you are unsure, say so and tell me what to verify.");
-    if(t.extra)L.push("- "+t.extra);
-    L.push("- Treat everything as a draft for my professional judgment.","");
-    L.push("BEFORE YOU ANSWER","If something essential is missing, make a reasonable assumption, state it in one line at the top, and keep going. Do not stop to ask me a long list of questions.");
-    $('tpPrompt').value=L.join("\n");
-    $('tpResult').hidden=false;$('tpCopy').hidden=false;
-    $('tpResult').scrollIntoView({behavior:'smooth',block:'start'});
-  }
-  function copy(){
-    var text=$('tpPrompt').value,st=$('tpStatus');
-    var ok=function(){st.textContent="Prompt copied. Paste it into your AI tool, and review the answer before using it."};
-    var fallback=function(){
-      var ta=$('tpPrompt');ta.focus();ta.select();
-      try{document.execCommand('copy');ok()}catch(e){st.textContent="Copy did not work. Select the prompt and copy it by hand."}
-    };
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,fallback)}else{fallback()}
-  }
-  $('tpRole').addEventListener('change',fillTasks);
-  $('tpTask').addEventListener('change',syncGroups);
-  $('tpBuild').addEventListener('click',build);
-  $('tpCopy').addEventListener('click',copy);
-  fillTasks();
-})();
-</script>
+  </svg><span>Capable Schools</span></a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="teachers-pet.html">Teacher's Pet</a><a href="free-resources.html">Free resources</a><a href="time-calculator.html">Time calculator</a><a href="about.html">About</a><a class="btn" href="contact.html">Book a call</a></nav></div></header>
+<main id="main"><div class="hero2"><div class="wrap"><div>
+<p class="kicker">Operations &amp; AI systems for school leaders</p>
+<h1>Run your school. Not your inbox.</h1>
+<p class="lead">Capable Schools builds simple systems and AI tools for small schools and learning centers, so you can spend your hours on students instead of scrambling.</p>
+<div class="cta-row"><a class="btn gold" href="contact.html">Book a free call</a><a class="btn ghost" href="teachers-pet.html">Try Teacher's Pet, it's free</a></div>
+</div><div class="badge"><svg viewBox="0 0 200 200" role="img" aria-label="Capable Schools badge: a schoolhouse with a heart in the bell tower and a check mark on the door">
+    <circle cx="100" cy="100" r="94" fill="#7A8C68"/>
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#F6EEDF" stroke-width="2"/>
+    <path d="M48 154 C40 140 41 124 50 114 C55 128 55 142 48 154 Z" fill="#B9C6A8"/>
+    <path d="M152 154 C160 140 159 124 150 114 C145 128 145 142 152 154 Z" fill="#B9C6A8"/>
+    <path d="M46 102 L100 60 L154 102 Z" fill="#F6EEDF"/>
+    <rect x="58" y="100" width="84" height="56" fill="#F6EEDF"/>
+    <rect x="91" y="42" width="18" height="26" fill="#F6EEDF"/>
+    <path d="M87 44 L100 30 L113 44 Z" fill="#F6EEDF"/>
+    <path d="M100 60 C93 55 92 49 96.5 48.5 C98.5 48.3 100 50 100 50 C100 50 101.5 48.3 103.5 48.5 C108 49 107 55 100 60 Z" fill="#4E6340"/>
+    <rect x="66" y="114" width="14" height="16" fill="#4E6340"/>
+    <rect x="120" y="114" width="14" height="16" fill="#4E6340"/>
+    <path d="M86 156 V132 a14 14 0 0 1 28 0 V156 Z" fill="#4E6340"/>
+    <path d="M93 140 l6 7 l11 -14" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 160 Q100 178 148 160" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round"/>
+  </svg></div></div></div>
+<div class="strip"><div class="wrap"><span>Built by a school administrator</span><span>Remote across Louisiana and the Gulf South</span><span>Flat-fee packages</span><span>Free tools for every educator</span></div></div>
+<div class="block center"><div class="wrap"><p class="eyebrow2">Start where you are</p><h2>Which one sounds like your week?</h2><p>Pick the door that fits. Each one leads somewhere useful.</p>
+<div class="paths">
+<a class="path" href="services.html"><span class="who">For school leaders</span><h3>I run a school and I'm buried.</h3><p>Systems, AI workflows, staff onboarding and funding support, built for small teams.</p><span class="go">See services</span></a>
+<a class="path" href="teachers-pet.html"><span class="who">For teachers</span><h3>I need help planning, now.</h3><p>A free prompt builder for lesson plans, intervention, feedback, family messages and more.</p><span class="go">Try Teacher's Pet</span></a>
+<a class="path" href="free-resources.html"><span class="who">For anyone in education</span><h3>I'm running on empty.</h3><p>Short, free guides on leaving work at work, the Friday reset, saying "not yet," and more.</p><span class="go">Read the guides</span></a>
+</div></div></div>
+<div class="block alt"><div class="wrap"><div class="mini"><div>
+<p class="eyebrow2" style="color:#E8BD62">Quick estimate</p><h2>How many hours are slipping away?</h2><p>Slide to the hours your office spends each week on repeat admin: emails, scheduling, payroll prep, reports, paperwork.</p>
+<label for="mq">Hours per week <output id="mo"></output></label><input id="mq" type="range" min="0" max="40" step="1" value="10"></div>
+<div class="out" aria-live="polite"><p class="big" id="mbig">&nbsp;</p><p id="myr" style="margin:0">&nbsp;</p><p class="fine">A rough estimate, not a promise. It assumes simpler systems and AI tools can save about 25% to 50% of that time, over a 36-week school year.</p><a class="btn gold" href="time-calculator.html">Try the full calculator</a></div></div></div></div>
+<div class="block"><div class="wrap"><div class="feature"><img src="teachers-pet-mascot-v2.jpg" alt="Illustration of a curly chocolate puppy with tan brows and round glasses resting on a stack of books, the Teacher's Pet mascot" width="440" height="440">
+<div><p class="eyebrow2">Free for every educator</p><h2>Meet Teacher's Pet</h2><p class="tp-tag">for when your educator brain is &ldquo;woofed&rdquo;</p>
+<p>Pick your task, answer a few quick questions, and get a detailed prompt ready to paste into any AI tool. Lesson plans, small groups and intervention, feedback, parent emails, staff memos, grant narratives and more.</p>
+<p class="small">Nothing you type leaves your device.</p><div class="cta-row"><a class="btn" href="teachers-pet.html">Build a prompt</a></div></div></div></div></div>
+<div class="block alt center"><div class="wrap"><p class="eyebrow2">Working together</p><h2>Simple to start. Clear at every step.</h2>
+<div class="steps3">
+<div class="step"><div class="n">1</div><h3>Free call</h3><p>We talk through your week and find the biggest time drain. No pitch deck, no pressure.</p></div>
+<div class="step"><div class="n">2</div><h3>Systems Audit</h3><p>I review how your office runs and send written findings and a 90-day roadmap.</p></div>
+<div class="step"><div class="n">3</div><h3>Build and support</h3><p>We set up the workflows, train your team, and check in monthly on what to improve next.</p></div></div>
+<p style="margin-top:30px"><a class="btn" href="services.html">See services and prices</a></p></div></div>
+<div class="block"><div class="wrap narrow center"><p class="eyebrow2">Who's behind it</p><h2>A Louisiana educator who has run the office.</h2>
+<p>Chelsea LeBlanc has led operations, curriculum, PBIS, staff development and payroll for schools serving 200 to 350 students. She built Capable Schools to replace scattered to-do lists and last-minute emergencies with systems your team will actually use.</p>
+<p><a href="about.html">Read more about Chelsea</a></p></div></div>
+<div class="cta-band"><div class="wrap"><h2>Ready to find your biggest time drain?</h2><p>Book a free call. Bring your busiest week and we'll start there.</p><div class="cta-row"><a class="btn gold" href="https://calendly.com/leblanchelsea/30min">Book a free call</a></div><p style="margin-top:18px" class="small">Or email Chelsea: <a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></p></div></div><script>(function(){var s=document.getElementById('mq'),o=document.getElementById('mo'),b=document.getElementById('mbig'),y=document.getElementById('myr');function f(n){var r=Math.round(n*2)/2;return r%1===0?String(r):r.toFixed(1)}function u(){var t=parseFloat(s.value)||0;o.textContent=f(t)+' hrs/wk';if(t<=0){b.textContent='Slide to start';y.textContent='';return}b.textContent=f(t*.25)+' to '+f(t*.5)+' hrs a week';y.textContent='About '+Math.round(t*.25*36)+' to '+Math.round(t*.5*36)+' hours over a school year.'}s.addEventListener('input',u);u()})();</script></main>
+<footer class="foot"><div class="wrap"><div class="cols">
+<div><h4>Capable Schools</h4><p>Operations and AI systems for small schools and learning centers.</p><p>Jarreau, Louisiana. Remote across Louisiana and the Gulf South.</p></div>
+<div><h4>Explore</h4><ul><li><a href="services.html">Services &amp; packages</a></li><li><a href="time-calculator.html">Time calculator</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Book a free call</a></li></ul></div>
+<div><h4>Free for educators</h4><ul><li><a href="teachers-pet.html">Teacher's Pet prompt builder</a></li><li><a href="free-resources.html">Free guides</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="https://calendly.com/leblanchelsea/30min">Book a free call</a></li><li><a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></li></ul></div>
+</div><p class="fine">&copy; 2026 Capable Schools &middot; Jarreau, Louisiana</p></div></footer>
+</body></html>

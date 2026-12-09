@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teacher's Pet | Free AI Prompt Builder for Teachers and Leaders</title><meta name="description" content="A free prompt builder for teachers and school administrators. Pick a task, answer a few questions, and paste a detailed prompt into any AI tool.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Gelasio:wght@600;700&family=Qwitcher+Grypen:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap topbar"><a class="brand" href="index.html"><svg viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="94" fill="#7A8C68"/>
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#F6EEDF" stroke-width="2"/>
+    <path d="M48 154 C40 140 41 124 50 114 C55 128 55 142 48 154 Z" fill="#B9C6A8"/>
+    <path d="M152 154 C160 140 159 124 150 114 C145 128 145 142 152 154 Z" fill="#B9C6A8"/>
+    <path d="M46 102 L100 60 L154 102 Z" fill="#F6EEDF"/>
+    <rect x="58" y="100" width="84" height="56" fill="#F6EEDF"/>
+    <rect x="91" y="42" width="18" height="26" fill="#F6EEDF"/>
+    <path d="M87 44 L100 30 L113 44 Z" fill="#F6EEDF"/>
+    <path d="M100 60 C93 55 92 49 96.5 48.5 C98.5 48.3 100 50 100 50 C100 50 101.5 48.3 103.5 48.5 C108 49 107 55 100 60 Z" fill="#4E6340"/>
+    <rect x="66" y="114" width="14" height="16" fill="#4E6340"/>
+    <rect x="120" y="114" width="14" height="16" fill="#4E6340"/>
+    <path d="M86 156 V132 a14 14 0 0 1 28 0 V156 Z" fill="#4E6340"/>
+    <path d="M93 140 l6 7 l11 -14" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 160 Q100 178 148 160" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round"/>
+  </svg><span>Capable Schools</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="teachers-pet.html" aria-current="page">Teacher's Pet</a><a href="free-resources.html">Free resources</a><a href="time-calculator.html">Time calculator</a><a href="about.html">About</a><a class="btn" href="contact.html">Book a call</a></nav></div></header>
+<main id="main"><div class="block"><div class="wrap narrow">
+  <div class="tp-head">
+    <img src="teachers-pet-mascot-v2.jpg" alt="Illustration of a curly chocolate puppy with tan brows and round glasses resting on a stack of books, the Teacher's Pet mascot" width="260" height="260">
+    <div>
+      <h1>Teacher's Pet</h1>
+      <p class="tp-tag">for when your educator brain is &ldquo;woofed&rdquo;</p>
+      <p>A free prompt builder for teachers and school leaders. Pick your role and task, answer a few quick questions, and get a detailed, ready-to-paste prompt for any AI tool. Nothing you type leaves your device.</p>
+    </div>
+  </div>
+  <div class="ed-note"><b>Privacy:</b> Describe the situation, not the people. Do not type student, family or staff names or other personal information. Anything an AI gives you is a draft for your professional judgment. It does not replace IEPs, 504 plans, legal review or your school's policies.</div>
+  <form class="ed-form" id="tpForm" onsubmit="return false">
+    <label for="tpRole">I am a<select id="tpRole"><option value="teacher">Teacher</option><option value="admin">School administrator or leader</option></select></label>
+    <label for="tpTask">I need help to<select id="tpTask"></select></label>
+    <label for="tpLevel">Grade level<select id="tpLevel"><option>Not grade-specific</option><option>Pre-K</option><option>Kindergarten</option><option>1st grade</option><option>2nd grade</option><option>3rd grade</option><option>4th grade</option><option>5th grade</option><option>6th grade</option><option>7th grade</option><option>8th grade</option><option>High school</option><option>Staff or adults</option></select></label>
+    <label for="tpArea">Subject or area<input id="tpArea" type="text" maxlength="100" placeholder="Example: 3rd grade math, or staff communication"></label>
+    <label class="wide" for="tpGoal">What do you need? Say it in plain words<textarea id="tpGoal" rows="3" maxlength="600" placeholder="Example: students keep mixing up numerators and denominators when comparing fractions"></textarea><small>The more specific you are, the better the prompt. No names.</small></label>
+    <div class="ed-groups" id="tpGroups" hidden>
+      <label for="tpBelow">Students below level<input id="tpBelow" type="number" min="0" max="60" value="6"></label>
+      <label for="tpOn">Students on level<input id="tpOn" type="number" min="0" max="60" value="12"></label>
+      <label for="tpAbove">Students above level<input id="tpAbove" type="number" min="0" max="60" value="4"></label>
+      <label for="tpMin">Minutes for the block<input id="tpMin" type="number" min="15" max="180" step="5" value="45"></label>
+    </div>
+    <label for="tpAudience">Who will read or use it? (optional)<input id="tpAudience" type="text" maxlength="100" placeholder="Example: families, my staff, my students"></label>
+    <label for="tpTone">Tone<select id="tpTone"><option>Warm and professional</option><option>Direct and concise</option><option>Encouraging</option><option>Formal</option><option>Friendly and casual</option></select></label>
+    <label for="tpLength">Length<select id="tpLength"><option>Short and quick to use</option><option selected>Medium</option><option>Detailed</option></select></label>
+    <label for="tpMust">Must include (optional)<input id="tpMust" type="text" maxlength="160" placeholder="Example: a vocabulary list, a deadline"></label>
+    <label class="wide" for="tpContext">Background or what you've already tried (optional)<input id="tpContext" type="text" maxlength="200" placeholder="Example: whole-class reteach, number lines, tight on time"></label>
+  </form>
+  <div class="ed-btns">
+    <button type="button" class="btn" id="tpBuild">Build my prompt</button>
+    <button type="button" class="btn alt" id="tpCopy" hidden>Copy prompt</button>
+  </div>
+  <p class="ed-status" id="tpStatus" aria-live="polite"></p>
+  <div class="ed-out" id="tpResult" hidden>
+    <div class="ed-block">
+      <h3>Your prompt</h3>
+      <textarea class="tp-prompt" id="tpPrompt" readonly aria-label="Your generated prompt"></textarea>
+      <h3 style="margin-top:16px">How to use it</h3>
+      <ul class="tp-tips">
+        <li>Paste it into Gemini, ChatGPT, Claude or any AI tool you already use.</li>
+        <li>Read the answer and edit it. Replace any placeholders like [Student A] yourself.</li>
+        <li>Follow up with &ldquo;make it shorter,&rdquo; &ldquo;simpler for grade 2,&rdquo; or &ldquo;give me a second version.&rdquo;</li>
+        <li>Check facts, standards and policies against your own sources.</li>
+      </ul>
+      <p style="margin-top:12px">Made by Capable Schools.</p>
+    </div>
+  </div>
+</div></div><div class="cta-band"><div class="wrap"><h2>Running a school, not just a classroom?</h2><p>Capable Schools builds the systems behind the school too. Book a free call to see where we could save you time.</p><div class="cta-row"><a class="btn gold" href="https://calendly.com/leblanchelsea/30min">Book a free call</a></div><p style="margin-top:18px" class="small">Or email Chelsea: <a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></p></div></div></main>
+<footer class="foot"><div class="wrap"><div class="cols">
+<div><h4>Capable Schools</h4><p>Operations and AI systems for small schools and learning centers.</p><p>Jarreau, Louisiana. Remote across Louisiana and the Gulf South.</p></div>
+<div><h4>Explore</h4><ul><li><a href="services.html">Services &amp; packages</a></li><li><a href="time-calculator.html">Time calculator</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Book a free call</a></li></ul></div>
+<div><h4>Free for educators</h4><ul><li><a href="teachers-pet.html">Teacher's Pet prompt builder</a></li><li><a href="free-resources.html">Free guides</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="https://calendly.com/leblanchelsea/30min">Book a free call</a></li><li><a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></li></ul></div>
+</div><p class="fine">&copy; 2026 Capable Schools &middot; Jarreau, Louisiana</p></div></footer>
+<script src="teachers-pet.js"></script></body></html>
