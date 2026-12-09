@@ -67,11 +67,23 @@ html{scroll-behavior:smooth}
 .result .btn:hover{background:var(--cream)}
 .bar{height:10px;border-radius:5px;background:rgba(255,255,255,.28);overflow:hidden;margin:0 0 16px}
 .bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .35s ease}
+
+.arts{display:grid;gap:12px;margin-top:18px}
+details.art{background:var(--paper);border:2px solid var(--line);border-radius:8px;transition:border-color .18s ease}
+details.art[open]{border-color:var(--sage)}
+details.art summary{cursor:pointer;list-style:none;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px;font:700 1.05rem/1.3 var(--label)}
+details.art summary::-webkit-details-marker{display:none}
+details.art summary::after{content:"+";font:700 1.6rem/1 var(--label);color:var(--sage);flex:none}
+details.art[open] summary::after{content:"\2212"}
+details.art .body{padding:0 18px 18px}
+details.art .body p,details.art .body li{font-size:1.1rem;max-width:62ch}
+details.art .body ul,details.art .body ol{margin:0 0 14px;padding-left:22px;display:grid;gap:6px}
+.min{font:600 .8rem var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-top:2px}
 footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;font-size:.95rem;color:var(--muted)}
 </style>
 <div class="col">
 <header class="nav">
-  <a href="#quiz">Time calculator</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
+  <a href="#quiz">Time calculator</a><a href="#services">Services</a><a href="#free">Free for educators</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
 </header>
 
 <div class="hero">
@@ -133,6 +145,67 @@ footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;fo
   </ul>
   <p class="small" style="margin-top:14px">Compliance work covers organization and paperwork flow only. It is not legal advice.</p>
   <p style="margin-top:14px"><b style="font-family:var(--label)">Who it's for:</b> small private schools, early learning centers, tutoring companies and special education agencies in Louisiana and the Gulf South.</p>
+</section>
+
+<section id="free">
+  <h2>Free for educators</h2>
+  <p>We are all overworked, and most of us are underpaid. These short guides are free for anyone who works in education. Take what helps and pass it on.</p>
+  <div class="arts">
+    <details class="art"><summary><span>How to leave work at work<span class="min">3 minute read</span></span></summary><div class="body">
+      <p>The workday does not end by itself. You have to end it. Try a 10-minute shutdown before you leave.</p>
+      <ol>
+        <li><b>Write down what is still open.</b> Put every loose end on one list so your brain can stop holding it.</li>
+        <li><b>Pick tomorrow's top three.</b> Only three. Everything else can wait.</li>
+        <li><b>Clear your desk and close your tabs.</b> A clear surface tells you the day is done.</li>
+        <li><b>Say a closing line out loud.</b> Something like "That's enough for today."</li>
+      </ol>
+      <p>Then set one rule for after hours. For example, no work email on your phone after 6 p.m., or a separate folder you only check at 7 a.m. Rules like these are easier to keep than promises to yourself.</p>
+    </div></details>
+    <details class="art"><summary><span>The Friday reset: 15 minutes that make Monday easier<span class="min">3 minute read</span></span></summary><div class="body">
+      <p>Monday feels heavy when Friday ended in a rush. A short reset helps you start the week lighter.</p>
+      <ul>
+        <li>Clear your inbox of anything you can answer in two minutes.</li>
+        <li>Write the three most important things for next week on a sticky note.</li>
+        <li>Check the calendar for the coming week. Look for deadlines and meetings that need prep.</li>
+        <li>Tidy your workspace and take home only what you will actually use.</li>
+        <li>Pick one thing to look forward to this weekend, and write that down too.</li>
+      </ul>
+      <p>You are not trying to finish everything. You are trying to leave a clear note for the person who shows up Monday, which is you.</p>
+    </div></details>
+    <details class="art"><summary><span>Self-care for people who run on caring for others<span class="min">4 minute read</span></span></summary><div class="body">
+      <p>Self-care is not a spa day you earn after everything else is done. For educators, it is mostly small, dull habits that protect your energy.</p>
+      <ul>
+        <li><b>Eat lunch away from your desk.</b> Even ten minutes counts.</li>
+        <li><b>Protect one thing each week</b> that is only for you, like a walk, a class, church, or coffee with a friend. Put it on the calendar like a meeting.</li>
+        <li><b>Stop answering everything right away.</b> Not every message is an emergency.</li>
+        <li><b>Ask for one specific kind of help.</b> "Can you cover my duty on Thursday?" is easier to say yes to than "I'm overwhelmed."</li>
+        <li><b>Notice what is too much.</b> Long-term exhaustion, dread or feeling numb are worth talking to a doctor or counselor about.</li>
+      </ul>
+      <p>If you are in crisis or thinking about hurting yourself, call or text 988, the Suicide and Crisis Lifeline in the U.S.</p>
+    </div></details>
+    <details class="art"><summary><span>How to say "not yet" without burning bridges<span class="min">3 minute read</span></span></summary><div class="body">
+      <p>Leaders get asked for everything. A flat "no" can feel harsh and a quick "yes" costs you your evenings. Try these in between.</p>
+      <ul>
+        <li><b>"I can do that by Friday, not today."</b> Give a real date.</li>
+        <li><b>"Here is what is on my plate. What should come off?"</b> This makes the trade-off visible.</li>
+        <li><b>"I can't take this on, but here is who might."</b> Pointing to another person is still help.</li>
+        <li><b>"Let me check and get back to you tomorrow."</b> You are allowed to think first.</li>
+      </ul>
+      <p>Keep it short. A long explanation invites an argument, and a clear answer respects everyone's time.</p>
+    </div></details>
+    <details class="art"><summary><span>Dig out of an overflowing inbox in 20 minutes<span class="min">3 minute read</span></span></summary><div class="body">
+      <p>When the inbox or the text thread feels hopeless, you do not need to read everything. You need a plan.</p>
+      <ol>
+        <li><b>Set a timer for 20 minutes.</b> You are done when it rings.</li>
+        <li><b>Sort the newest first.</b> Old messages that mattered have usually come back.</li>
+        <li><b>Reply to anything that takes under two minutes.</b></li>
+        <li><b>Move anything that needs real work into one folder or list</b> and schedule time for it.</li>
+        <li><b>Archive the rest.</b> If it was important, someone will write again.</li>
+      </ol>
+      <p>Then change one thing so it doesn't pile up again, such as turning off notifications or setting two check times a day.</p>
+    </div></details>
+  </div>
+  <p class="small" style="margin-top:16px">These guides are general tips, not medical or legal advice.</p>
 </section>
 
 <section id="packages">
