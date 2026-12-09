@@ -384,7 +384,7 @@
   {
    "id": "headspace",
    "name": "Headspace for educators",
-   "category": "Wellness",
+   "category": "Self-care",
    "free": true,
    "offer": "Free Headspace subscription for educators.",
    "how": "Use Headspace's educators page.",
@@ -398,7 +398,7 @@
   {
    "id": "calm",
    "name": "Calm for schools",
-   "category": "Wellness",
+   "category": "Self-care",
    "free": true,
    "offer": "Free curated content and mindfulness tools.",
    "how": "Use Calm's schools resources page.",
@@ -666,6 +666,34 @@
    "expires": null,
    "src": "Reported by FOX LA (May 2026)",
    "seasonal": "Ran in 2026. Watch for TPT's sale around Teacher Appreciation Week."
+  },
+  {
+   "id": "underarmour",
+   "name": "Under Armour educator discount",
+   "category": "Self-care",
+   "free": false,
+   "offer": "20% off online and in the UA app, plus 10% off at UA Factory House locations.",
+   "how": "Verify as an educator through ID.me. At checkout, pick the Military and First Responder Discount option, which is how ID.me verified educators are handled there.",
+   "where": "Online and Factory House stores",
+   "url": "https://www.neamb.com/shopping-discounts/top-teacher-deals-discounts.htm",
+   "verified": "2026-12-09",
+   "added": "2026-12-09",
+   "expires": null,
+   "src": "Listed by NEA Member Benefits (page dated Mar 2026). Confirm with the company."
+  },
+  {
+   "id": "champion",
+   "name": "Champion educator discount",
+   "category": "Self-care",
+   "free": false,
+   "offer": "10% off at Champion.com.",
+   "how": "Certified and retired educators verify through ID.me.",
+   "where": "Online",
+   "url": "https://www.neamb.com/shopping-discounts/top-teacher-deals-discounts.htm",
+   "verified": "2026-12-09",
+   "added": "2026-12-09",
+   "expires": null,
+   "src": "Listed by NEA Member Benefits (page dated Mar 2026). Confirm with the company."
   }
  ],
  "launch": "2026-12-09"
