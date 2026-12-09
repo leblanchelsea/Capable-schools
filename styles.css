@@ -171,6 +171,7 @@ html{scroll-behavior:smooth}
 .fix h3{font:700 1.35rem/1.25 var(--label);margin:0 0 6px}.fix .prob{font-style:italic;color:var(--muted);margin:0 0 12px}
 .fix .gets{font:700 .74rem var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);margin:0 0 8px}
 a.item{display:block;text-decoration:none;color:var(--deep);transition:transform .18s ease,border-color .18s ease}a.item:hover{transform:translateY(-3px);border-color:var(--sage)}
+.sf .wide{grid-column:1/-1}.morale-anchor{scroll-margin-top:110px}#morale{scroll-margin-top:90px}
 .foot{background:var(--deep);color:#e9e2cf;padding:46px 0 28px}
 .foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px}
 .foot a{color:#f3e9cf}.foot h4{font:700 .78rem var(--label);letter-spacing:.16em;text-transform:uppercase;color:#E8BD62;margin:0 0 10px}
