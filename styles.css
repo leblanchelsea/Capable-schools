@@ -178,6 +178,11 @@ a.item{display:block;text-decoration:none;color:var(--deep);transition:transform
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}.foot p{max-width:34ch;font-size:1.05rem;margin:0 0 8px}
 .foot .fine{margin-top:28px;border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:.92rem;text-align:center;max-width:none}
 
+.paths2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.path{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:12px;padding:26px;text-decoration:none;color:var(--deep);min-width:0}
+.path h2{margin:0}.path ul{margin:0 0 10px 1.1em;padding:0}.path li{margin:0 0 6px}
+.path .btn{align-self:flex-start;margin-top:auto;display:inline-block}
+.path:hover{border-color:var(--sage)}
 ol.cyc{padding-left:1.3em;margin:12px 0}ol.cyc li{margin:0 0 10px}
 .slidebox{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:10px;scrollbar-width:thin}
 .slidebox figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:center}
