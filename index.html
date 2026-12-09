@@ -1,0 +1,127 @@
+<title>Capable Schools</title>
+<meta name="claude:search" content="One-page website for Capable Schools, a remote operations and AI systems consulting business for small schools and learning centers in Louisiana and the Gulf South. Sage green and cream farmhouse styling with a schoolhouse badge. Sections cover services, packages, how it works, about and booking a free call.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Gelasio:wght@600;700&family=Qwitcher+Grypen:wght@700&display=swap" rel="stylesheet">
+<style>
+/* Layout: one centered column on cream. Sage hero band, then plain sections divided by gold rules. Single look by choice. */
+:root{
+  --cream:#F6EEDF; --paper:#FBF6EA; --sage:#7A8C68; --deep:#2F3D28; --leaf:#46603B; --gold:#D9A441; --line:#D8C4A3; --muted:#4F5A44;
+  --script:"Qwitcher Grypen","Sacramento",cursive; --serif:"Crimson Text",Georgia,serif; --label:"Gelasio",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--cream);color:var(--deep);font-family:var(--serif);font-size:1.2rem;line-height:1.55;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.col{max-width:880px;margin:0 auto}
+a{color:var(--leaf)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header.nav{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;padding:18px 0;font:700 .78rem var(--label);letter-spacing:.16em;text-transform:uppercase}
+header.nav a{text-decoration:none;color:var(--leaf)}
+.hero{text-align:center;padding:24px 0 52px;display:flex;flex-direction:column;align-items:center}
+.hero svg{width:min(200px,50vw);height:auto}
+.hero h1{font:700 clamp(3.6rem,15vw,7rem)/1 var(--script);margin:6px 0 0;color:var(--deep)}
+.rule{width:72px;height:4px;background:var(--gold);border-radius:2px;margin:18px auto}
+.kicker{font:700 .8rem var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--leaf);margin:0 0 10px}
+.tag{font-style:italic;font-size:clamp(1rem,4.2vw,1.5rem);color:var(--muted);margin:0 0 26px;white-space:nowrap}
+.btn{display:inline-block;background:var(--sage);color:#fff;font:700 .9rem var(--label);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:15px 26px;border-radius:6px}
+.btn:hover{background:var(--leaf)}
+section{padding:46px 0;border-top:2px solid var(--line)}
+h2{font:700 clamp(1.5rem,5vw,2rem)/1.2 var(--label);margin:0 0 14px;text-wrap:balance}
+p{margin:0 0 14px;max-width:65ch}
+ul.do{margin:0;padding:0;list-style:none;display:grid;gap:12px;max-width:65ch}
+ul.do li{padding-left:30px;position:relative}
+ul.do li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border-left:3px solid var(--gold);border-bottom:3px solid var(--gold);transform:rotate(-45deg)}
+.small{font-size:1rem;color:var(--muted)}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px;margin-top:20px}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:8px;padding:20px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card h3{font:700 1.05rem/1.25 var(--label);margin:0}
+.card .price{font:700 1.7rem var(--label);color:var(--leaf)}
+.card .len{font-size:.95rem;color:var(--muted);margin:0}
+.card p{font-size:1.05rem;margin:0}
+.steps{display:grid;gap:18px;margin:18px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{padding-left:50px;position:relative;max-width:65ch}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--sage);color:#fff;font:700 1rem/34px var(--label);text-align:center}
+.steps b{font-family:var(--label)}
+.contact{text-align:center}
+.contact p{margin-left:auto;margin-right:auto}
+footer{border-top:2px solid var(--line);padding:26px 0 40px;text-align:center;font-size:.95rem;color:var(--muted)}
+</style>
+<div class="col">
+<header class="nav">
+  <a href="#services">Services</a><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Book a call</a>
+</header>
+
+<div class="hero">
+  <svg viewBox="0 0 200 200" role="img" aria-label="Capable Schools badge: a schoolhouse with a heart in the bell tower and a check mark on the door">
+    <circle cx="100" cy="100" r="94" fill="#7A8C68"/>
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#F6EEDF" stroke-width="2"/>
+    <path d="M48 154 C40 140 41 124 50 114 C55 128 55 142 48 154 Z" fill="#B9C6A8"/>
+    <path d="M152 154 C160 140 159 124 150 114 C145 128 145 142 152 154 Z" fill="#B9C6A8"/>
+    <path d="M46 102 L100 60 L154 102 Z" fill="#F6EEDF"/>
+    <rect x="58" y="100" width="84" height="56" fill="#F6EEDF"/>
+    <rect x="91" y="42" width="18" height="26" fill="#F6EEDF"/>
+    <path d="M87 44 L100 30 L113 44 Z" fill="#F6EEDF"/>
+    <path d="M100 60 C93 55 92 49 96.5 48.5 C98.5 48.3 100 50 100 50 C100 50 101.5 48.3 103.5 48.5 C108 49 107 55 100 60 Z" fill="#4E6340"/>
+    <rect x="66" y="114" width="14" height="16" fill="#4E6340"/>
+    <rect x="120" y="114" width="14" height="16" fill="#4E6340"/>
+    <path d="M86 156 V132 a14 14 0 0 1 28 0 V156 Z" fill="#4E6340"/>
+    <path d="M93 140 l6 7 l11 -14" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 160 Q100 178 148 160" fill="none" stroke="#E3B24E" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <h1>Capable Schools</h1>
+  <div class="rule"></div>
+  <p class="kicker">Operations &amp; AI Systems for School Leaders</p>
+  <p class="tag">You run the school. We run the systems behind it.</p>
+  <a class="btn" href="#contact">Book a free call</a>
+</div>
+
+<section id="services">
+  <h2>Less scrambling. More time for students.</h2>
+  <p>Small schools and learning centers lose hours every week to scheduling, staff onboarding, parent communication, payroll prep and compliance paperwork. Capable Schools builds simple systems your team will actually use, with AI tools where they save time. All work is remote.</p>
+  <ul class="do">
+    <li>Streamline admin, payroll prep and reporting</li>
+    <li>Set up AI workflows for parent communication, scheduling and documentation</li>
+    <li>Build staff onboarding and training systems</li>
+    <li>Set up PBIS and school culture structures</li>
+    <li>Organize special education compliance workflows</li>
+  </ul>
+  <p class="small" style="margin-top:14px">Compliance work covers organization and paperwork flow only. It is not legal advice.</p>
+  <p style="margin-top:14px"><b style="font-family:var(--label)">Who it's for:</b> small private schools, early learning centers, tutoring companies and special education agencies in Louisiana and the Gulf South.</p>
+</section>
+
+<section id="packages">
+  <h2>Packages</h2>
+  <p>Start with a clear picture of where the time goes, then build only what you need.</p>
+  <div class="pk">
+    <div class="card"><h3>Systems Audit</h3><div class="price">$950</div><p class="len">2 weeks, flat fee</p><p>Written findings and a 90-day roadmap.</p></div>
+    <div class="card"><h3>AI Workflow Setup</h3><div class="price">$1,500</div><p class="len">3-4 weeks, flat fee</p><p>2-3 automated workflows, documented, with your staff trained.</p></div>
+    <div class="card"><h3>Monthly Support, 10 hrs</h3><div class="price">$850</div><p class="len">per month</p><p>Remote operations help and a monthly summary.</p></div>
+    <div class="card"><h3>Monthly Support, 20 hrs</h3><div class="price">$1,500</div><p class="len">per month</p><p>The same support with more hours.</p></div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>Free call.</b> We talk through your week and find the biggest time drain. No pitch deck, no pressure.</li>
+    <li><b>Systems Audit.</b> I review how your office runs and send you written findings and a 90-day roadmap.</li>
+    <li><b>Build and support.</b> We set up the workflows, train your team, and check in each month on what to improve next.</li>
+  </ol>
+</section>
+
+<section id="about">
+  <h2>About Capable Schools</h2>
+  <p>Chelsea LeBlanc is a Louisiana educator and school administrator who has led operations, curriculum, PBIS, staff development and payroll for schools serving 200 to 350 students.</p>
+  <p>She started Capable Schools to help school leaders replace scattered to-do lists and last-minute emergencies with simple systems and AI tools their teams will actually use. Her approach puts relationships first, because the right structure gives leaders their time back.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Ready to find your biggest time drain?</h2>
+  <p>Book a free call. Bring your busiest week and we'll start there.</p>
+  <p><a class="btn" href="https://calendly.com/leblanchelsea/30min">Book a free call</a></p>
+  <p class="small">Or email Chelsea directly: <a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></p>
+</section>
+
+<footer>&copy; 2026 Capable Schools &middot; Jarreau, Louisiana &middot; Remote across Louisiana and the Gulf South</footer>
+</div>
