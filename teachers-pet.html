@@ -4,7 +4,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Gelasio:wght@600;700&family=Qwitcher+Grypen:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612091814"></head>
+<link rel="stylesheet" href="styles.css?v=202612092220"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap topbar"><a class="brand" href="index.html"><svg viewBox="0 0 200 200" aria-hidden="true">
     <circle cx="100" cy="100" r="94" fill="#7A8C68"/>
@@ -47,6 +47,7 @@
     <label for="tpAudience">Who will read or use it? (optional)<input id="tpAudience" type="text" maxlength="100" placeholder="Example: families, my staff, my students"></label>
     <label for="tpTone">Tone<select id="tpTone"><option>Warm and professional</option><option>Direct and concise</option><option>Encouraging</option><option>Formal</option><option>Friendly and casual</option></select></label>
     <label for="tpLength">Length<select id="tpLength"><option>Short and quick to use</option><option selected>Medium</option><option>Detailed</option></select></label>
+    <label class="wide" for="tpExtra" id="tpExtraWrap" hidden><span id="tpExtraLabel"></span><input id="tpExtra" type="text" maxlength="200"></label>
     <label for="tpMust">Must include (optional)<input id="tpMust" type="text" maxlength="160" placeholder="Example: a vocabulary list, a deadline"></label>
     <label class="wide" for="tpContext">Background or what you've already tried (optional)<input id="tpContext" type="text" maxlength="200" placeholder="Example: whole-class reteach, number lines, tight on time"></label>
   </form>
@@ -59,14 +60,7 @@
     <div class="ed-block">
       <h3>Your prompt</h3>
       <textarea class="tp-prompt" id="tpPrompt" readonly aria-label="Your generated prompt"></textarea>
-      <h3 style="margin-top:16px">How to use it</h3>
-      <ul class="tp-tips">
-        <li>Paste it into Gemini, ChatGPT, Claude or any AI tool you already use.</li>
-        <li>Read the answer and edit it. Replace any placeholders like [Student A] yourself.</li>
-        <li>Follow up with &ldquo;make it shorter,&rdquo; &ldquo;simpler for grade 2,&rdquo; or &ldquo;give me a second version.&rdquo;</li>
-        <li>Check facts, standards and policies against your own sources.</li>
-      </ul>
-      <p style="margin-top:12px">Made by Capable Schools.</p>
+      <h3 style="margin-top:16px">How to use it</h3><ul class="tp-tips"><li>Paste it into Gemini, ChatGPT, Claude or any AI tool you already use.</li><li>Read the answer and edit it. Replace placeholders like [Student A] yourself.</li></ul><h3 style="margin-top:16px">Check before you use it</h3><ul class="tp-tips" id="tpVerify"></ul><h3 style="margin-top:16px">Keep going</h3><p class="small">Tap one to copy it, then paste it as your next message in the same chat.</p><div class="ed-btns"><button type="button" class="btn alt tp-fu" data-text="Make it shorter.">Make it shorter</button><button type="button" class="btn alt tp-fu" data-text="Rewrite this in simpler words for a lower grade level.">Simplify it</button><button type="button" class="btn alt tp-fu" data-text="Give me a second version with a different approach.">Second version</button><button type="button" class="btn alt tp-fu" data-text="List the three things in this answer I should double-check before I use it.">What should I verify?</button></div><p style="margin-top:12px">Made by Capable Schools.</p>
     </div>
   </div>
 </div></div><div class="cta-band"><div class="wrap"><h2>Running a school, not just a classroom?</h2><p>Capable Schools builds the systems behind the school too. Book a free call to see where we could save you time.</p><div class="cta-row"><a class="btn gold" href="https://calendly.com/leblanchelsea/30min">Book a free call</a></div><p style="margin-top:18px" class="small">Or email Chelsea: <a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></p></div></div></main>
@@ -76,4 +70,4 @@
 <div><h4>Free for educators</h4><ul><li><a href="teachers-pet.html">Teacher's Pet Prompts prompt builder</a></li><li><a href="deals.html">Stretch Your Check: teacher deals</a></li><li><a href="free-resources.html">Free guides</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="https://calendly.com/leblanchelsea/30min">Book a free call</a></li><li><a href="mailto:leblanchelsea@gmail.com">leblanchelsea@gmail.com</a></li></ul></div>
 </div><p class="fine">&copy; 2026 Capable Schools &middot; Jarreau, Louisiana</p></div></footer>
-<script>(function(){var b=document.querySelector('.menu-btn'),h=document.querySelector('header.site');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();</script><script src="teachers-pet.js?v=202612091814"></script></body></html>
+<script>(function(){var b=document.querySelector('.menu-btn'),h=document.querySelector('header.site');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();</script><script src="teachers-pet.js?v=202612092220"></script></body></html>
