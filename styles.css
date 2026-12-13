@@ -97,7 +97,7 @@ details.art .body ul,details.art .body ol{margin:0 0 14px;padding-left:22px;disp
 body{margin:0;background:var(--cream);color:var(--deep);font-family:var(--serif);font-size:1.2rem;line-height:1.55}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--gold);color:var(--deep);padding:8px 14px;z-index:100;font:700 .9rem var(--label)}
+.promo{display:block;background:#E8A317;color:#2F3D28;text-align:center;text-decoration:none;font:700 1rem Crimson Text,serif;padding:9px 16px;letter-spacing:.02em}.promo:hover{background:#F0B429}.promo b{text-transform:uppercase;letter-spacing:.08em}.skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--gold);color:var(--deep);padding:8px 14px;z-index:100;font:700 .9rem var(--label)}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .narrow{max-width:900px}
 .site{background:var(--cream);border-bottom:2px solid var(--line)}
