@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-09",
+ "lastChecked": "2026-12-14",
  "deals": [
   {
    "id": "chatgpt-teachers",
@@ -10,7 +10,7 @@
    "how": "Verify your educator status at chatgpt.com/k12-verification. OpenAI says pricing may change after the free period and it will give notice; check its page for the current end date.",
    "where": "U.S. K-12",
    "url": "https://openai.com/index/chatgpt-for-teachers/",
-   "verified": "2026-12-08",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -20,10 +20,10 @@
    "category": "Design",
    "free": true,
    "offer": "Free for K-12 teachers and their students.",
-   "how": "Sign up with a school, district or Google-certified email and confirm your teaching credentials. Existing Canva users can upgrade their account.",
+   "how": "Use the Get verified link on Canva's page. Register with an education email or upload proof of employment; Canva says verification takes a few days. Existing Canva users can upgrade their account and keep their designs.",
    "where": "K-12 teachers",
    "url": "https://www.canva.com/education/",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -36,7 +36,7 @@
    "how": "Your school or district applies, not you personally. Ask your tech lead whether your school has it, and use your school account.",
    "where": "Schools",
    "url": "https://edu.google.com/workspace-for-education/editions/overview/",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -45,11 +45,11 @@
    "name": "Adobe Creative Cloud Pro for teachers",
    "category": "Software",
    "free": false,
-   "offer": "$19.99/month for the first year (regularly $69.99), then $39.99/month. Price can change at renewal.",
-   "how": "Adobe may ask for a school email, teacher ID, pay slip or offer letter. Homeschool programs count. A 7-day trial is available.",
+   "offer": "$19.99/month (annual plan billed monthly) for the first year, then $39.99/month. Prepaid annual is $239.88 the first year, then $479.88. Price can change at renewal.",
+   "how": "Open to teachers who are first-time members, bought directly from the Adobe Store. Limited to one membership per customer. Adobe verifies eligibility at checkout.",
    "where": "Nationwide",
    "url": "https://www.adobe.com/education/students/creativecloud.html",
-   "verified": "2026-12-08",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -75,7 +75,7 @@
    "how": "Enroll in Michaels Rewards and complete educator verification online.",
    "where": "Michaels stores and online",
    "url": "https://www.michaels.com/lp/special-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -88,7 +88,7 @@
    "how": "Not teacher-only: it is for Louisiana residents with a current library card. Check out a pass through a participating public library.",
    "where": "Louisiana",
    "url": "https://library.la.gov/check-out-louisiana/",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -101,7 +101,7 @@
    "how": "Join Target Circle, then verify through the Target app or Target.com (handled by SheerID). You need a school document with your name, school and a date this academic year, such as a teacher ID or a pay stub from the last 90 days. Teachers at K-12 schools, colleges, daycares and homeschool teachers qualify.",
    "where": "U.S.",
    "url": "https://www.target.com/help/article/000082518",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -111,10 +111,10 @@
    "category": "Birthday freebies",
    "free": true,
    "offer": "A free birthday treat. It is a cookie or brownie at the base level, up to a free entree at the top level.",
-   "how": "Join Chick-fil-A One (free). The reward arrives on your birthday and lasts 30 days. Chick-fil-A says options can change without notice.",
+   "how": "Join Chick-fil-A One (free). The reward arrives on your birthday; check the app for how long it lasts. Chick-fil-A says options can change without notice.",
    "where": "Chick-fil-A restaurants",
    "url": "https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/creating-and-managing-your-account/what-is-the-birthday-reward-for-each-membership-tier",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -127,7 +127,7 @@
    "how": "Join Starbucks Rewards (free) and check the app near your birthday.",
    "where": "Starbucks",
    "url": "https://about.starbucks.com/press/2026/reimagined-starbucks-rewards-loyalty-program-launches-with-new-member-benefits/",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -140,7 +140,7 @@
    "how": "Join Krispy Kreme Rewards (free) and see the Rewards FAQ for how the birthday gift works.",
    "where": "Krispy Kreme",
    "url": "https://www.krispykreme.com/rewards",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -153,7 +153,7 @@
    "how": "Download the SONIC app, register, then go to account settings and choose \"I'm A Teacher.\" Open to K-12 and university teachers, faculty and staff. Described in a 2023 Sonic announcement, so check the app for current perks.",
    "where": "SONIC Drive-In",
    "url": "https://stories.inspirebrands.com/sonic-applauds-educators-with-2023-week-of-rewards/",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null
   },
@@ -166,7 +166,7 @@
    "how": "Verify your employment through ID.me.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -180,7 +180,7 @@
    "how": "Sign up through Samsung's Education Offers Program.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -194,7 +194,7 @@
    "how": "Available to eligible education faculty.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -208,7 +208,7 @@
    "how": "Sign up with a school (.edu) email.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -222,7 +222,7 @@
    "how": "Apply through Figma's education program.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -236,7 +236,7 @@
    "how": "Verify your teacher status with Intuit. Handy if you run a side business or a PTO account.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -250,7 +250,7 @@
    "how": "Verify educator eligibility with Autodesk.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -264,7 +264,7 @@
    "how": "No special eligibility stated.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -278,7 +278,7 @@
    "how": "No sign-up requirement stated.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -292,7 +292,7 @@
    "how": "Join the Blick for Educators program.",
    "where": "Online and stores",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -306,7 +306,7 @@
    "how": "For teachers, administrators and school officials.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -320,7 +320,7 @@
    "how": "Get an Educator's Discount Card.",
    "where": "Half Price Books stores",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -334,7 +334,7 @@
    "how": "Sign up for the BAM Educator Card.",
    "where": "Books-A-Million",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -348,7 +348,7 @@
    "how": "Offered to teachers on ThriftBooks.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -362,7 +362,7 @@
    "how": "Offered to teachers.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -376,7 +376,7 @@
    "how": "Use the educator offer.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -390,7 +390,7 @@
    "how": "Use Headspace's educators page.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -404,7 +404,7 @@
    "how": "Use Calm's schools resources page.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -418,7 +418,7 @@
    "how": "Verify your teacher status.",
    "where": "Online and stores",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -432,7 +432,7 @@
    "how": "Verified teachers.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -446,7 +446,7 @@
    "how": "Show a teacher ID.",
    "where": "Stores and online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -460,7 +460,7 @@
    "how": "Offered to teachers.",
    "where": "Stores and online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -474,7 +474,7 @@
    "how": "Show a teacher ID.",
    "where": "Stores and online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -488,7 +488,7 @@
    "how": "Offered to teachers.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -502,7 +502,7 @@
    "how": "Verify through ID.me.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -516,7 +516,7 @@
    "how": "Current or retired educators.",
    "where": "Stores and online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -530,7 +530,7 @@
    "how": "Offered to teachers.",
    "where": "Stores and online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -544,7 +544,7 @@
    "how": "Join Costco as a new member and claim the teacher offer.",
    "where": "Costco",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -558,7 +558,7 @@
    "how": "Use Hertz's teacher page.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -572,7 +572,7 @@
    "how": "Use code TEACH.",
    "where": "Online",
    "url": "https://www.teachforamerica.org/teacher-appreciation/deals-and-discounts",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by Teach For America (page dated Apr 2026). Confirm with the company."
@@ -676,7 +676,7 @@
    "how": "Verify as an educator through ID.me. At checkout, pick the Military and First Responder Discount option, which is how ID.me verified educators are handled there.",
    "where": "Online and Factory House stores",
    "url": "https://www.neamb.com/shopping-discounts/top-teacher-deals-discounts.htm",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by NEA Member Benefits (page dated Mar 2026). Confirm with the company."
@@ -690,7 +690,7 @@
    "how": "Certified and retired educators verify through ID.me.",
    "where": "Online",
    "url": "https://www.neamb.com/shopping-discounts/top-teacher-deals-discounts.htm",
-   "verified": "2026-12-09",
+   "verified": "2026-12-14",
    "added": "2026-12-09",
    "expires": null,
    "src": "Listed by NEA Member Benefits (page dated Mar 2026). Confirm with the company."
