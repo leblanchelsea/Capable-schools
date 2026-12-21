@@ -18,5 +18,5 @@ fetch('deals.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return 
  Object.keys(cs).sort().forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;cat.appendChild(o)});
  if(j.lastChecked)upd.textContent='Last full check: '+fmt(j.lastChecked)+'.';
  [q,cat,fr].forEach(function(e){e.addEventListener('input',render)});render();
-}).catch(function(){list.innerHTML='<p>The list could not load right now. Please refresh, or email leblanchelsea@gmail.com.</p>'});
+}).catch(function(){list.innerHTML='<p>The list could not load right now. Please refresh, or email chelsea@capableschools.com.</p>'});
 })();
