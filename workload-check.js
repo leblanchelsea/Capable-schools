@@ -232,6 +232,11 @@ var D={
    ],
    "p": [
     [
+     "Discipline and Monthly Event Kit, $39. A flowchart, forms, an ABC log and a Google tracker for a monthly event students earn.",
+     "discipline-kit.html",
+     "See the kit"
+    ],
+    [
      "Student Discipline Reform. A flat-fee project, quoted on a free call.",
      "services-leaders.html#fix-discipline",
      "See what you get"
