@@ -289,6 +289,11 @@ var D={
    ],
    "p": [
     [
+     "Master Schedule, from $750. Tell me what your school has and what matters most, and I build your schedule and go over it with you.",
+     "schedule-request.html",
+     "See prices and start the form"
+    ],
+    [
      "Spring Reset, Part 4: Plan Next Year Now. Quoted on a free call.",
      "services-leaders.html#spring-reset",
      "See the Spring Reset"
