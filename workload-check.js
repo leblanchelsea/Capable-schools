@@ -14,9 +14,21 @@ var D={
     "teachers-pet.html"
    ],
    "p": [
-    "Lesson Review, $75. I review one lesson you record and send you a one-page analysis with next steps.",
-    "services-teachers.html#teacher-help",
-    "See the Lesson Review"
+    [
+     "Wonders of Our World, $19.99. A ready-made project unit for grades 3 to 8.",
+     "https://www.teacherspayteachers.com/Product/Wonders-of-our-World-PBL-Unit-18890760",
+     "See the unit"
+    ],
+    [
+     "Ready-to-use activities and templates for other grades, from $2.",
+     "https://www.teacherspayteachers.com/store/chelsea-leblanc",
+     "See my store"
+    ],
+    [
+     "Lesson Review, $75. I review one lesson you record and send you a one-page analysis with next steps.",
+     "services-teachers.html#teacher-help",
+     "See the Lesson Review"
+    ]
    ]
   },
   {
@@ -31,9 +43,26 @@ var D={
     "teachers-pet.html"
    ],
    "p": [
-    "If you teach 3rd grade math: the Math Rx Packet, $20. The answer codes point you to the lesson to teach next.",
-    "https://www.teacherspayteachers.com/Product/Math-Rx-Pathway-Packet-Grade-3-18885336",
-    "See the packet"
+    [
+     "Weekly Bellringer Template, $2. Five minutes of math a day with a simple 5-point rubric.",
+     "https://www.teacherspayteachers.com/Product/Weekly-Bellringer-Template-18671847",
+     "See the template"
+    ],
+    [
+     "Math Rx Packet, Grade 3, $20.",
+     "https://www.teacherspayteachers.com/Product/Math-Rx-Pathway-Packet-Grade-3-18885336",
+     "Get Grade 3"
+    ],
+    [
+     "Math Rx Packet, Grade 6, $20.",
+     "https://www.teacherspayteachers.com/Product/Grade-6-Math-Rx-Intervention-Pathway-Packet-18911627",
+     "Get Grade 6"
+    ],
+    [
+     "Math Intervention Guide, Grade 7, $20.",
+     "https://www.teacherspayteachers.com/Product/Grade-7-Math-Intervention-Guide-Answer-Codes-Small-Group-Pathway-Packet-18921210",
+     "Get Grade 7"
+    ]
    ]
   },
   {
@@ -48,9 +77,16 @@ var D={
     "teachers-pet.html"
    ],
    "p": [
-    "Parent Communication Toolkit. Message templates, scripts for hard conversations and a simple record. Price given on a free call.",
-    "services-teachers.html#teacher-help",
-    "See the toolkit"
+    [
+     "Course Syllabus and Meet the Teacher, $2. Tell families what to expect up front.",
+     "https://www.teacherspayteachers.com/Product/Course-SyllabusMeet-the-Teacher-13834606",
+     "See the template"
+    ],
+    [
+     "Parent Communication Toolkit. Message templates, scripts for hard conversations and a simple record. Price given on a free call.",
+     "services-teachers.html#teacher-help",
+     "See the toolkit"
+    ]
    ]
   },
   {
@@ -65,9 +101,11 @@ var D={
     "free-resources.html"
    ],
    "p": [
-    "Coaching Cycle on one behavior goal, all remote. Quoted on a free call.",
-    "services-teachers.html#coaching",
-    "See how coaching works"
+    [
+     "Coaching Cycle on one behavior goal, all remote. Quoted on a free call.",
+     "services-teachers.html#coaching",
+     "See how coaching works"
+    ]
    ]
   },
   {
@@ -82,9 +120,11 @@ var D={
     "free-resources.html"
    ],
    "p": [
-    "1-on-1 Workload Check. A call and a short written plan for what to cut, share or simplify. Price given on a free call.",
-    "services-teachers.html#teacher-help",
-    "See the Workload Check"
+    [
+     "1-on-1 Workload Check. A call and a short written plan for what to cut, share or simplify. Price given on a free call.",
+     "services-teachers.html#teacher-help",
+     "See the Workload Check"
+    ]
    ]
   },
   {
@@ -98,7 +138,7 @@ var D={
     "Guide: how to say \"not yet\"",
     "free-resources.html"
    ],
-   "p": null
+   "p": []
   },
   {
    "n": "Small groups and catching kids up",
@@ -112,9 +152,26 @@ var D={
     "sample-quick-check.html"
    ],
    "p": [
-    "If you teach 3rd grade math: the Math Rx Packet, $20. It has 25 skill lessons ready for small groups.",
-    "https://www.teacherspayteachers.com/Product/Math-Rx-Pathway-Packet-Grade-3-18885336",
-    "See the packet"
+    [
+     "Let's Get F.I.I.T.T., $7.99. Editable math station slides for grades 1 to 8.",
+     "https://www.teacherspayteachers.com/Product/Lets-Get-FIITT-Small-Group-Rotation-Layout-Math-18882320",
+     "See the stations"
+    ],
+    [
+     "Math Rx Packet, Grade 3, $20.",
+     "https://www.teacherspayteachers.com/Product/Math-Rx-Pathway-Packet-Grade-3-18885336",
+     "Get Grade 3"
+    ],
+    [
+     "Math Rx Packet, Grade 6, $20.",
+     "https://www.teacherspayteachers.com/Product/Grade-6-Math-Rx-Intervention-Pathway-Packet-18911627",
+     "Get Grade 6"
+    ],
+    [
+     "Math Intervention Guide, Grade 7, $20.",
+     "https://www.teacherspayteachers.com/Product/Grade-7-Math-Intervention-Guide-Answer-Codes-Small-Group-Pathway-Packet-18921210",
+     "Get Grade 7"
+    ]
    ]
   },
   {
@@ -129,9 +186,16 @@ var D={
     "free-resources.html"
    ],
    "p": [
-    "2027 Teacher-Parent Balance Planner, $9. A printable PDF sold on Etsy.",
-    "https://www.etsy.com/listing/4649216611/2027-planner-printable-for-teacher-moms",
-    "See the planner"
+    [
+     "2027 Teacher-Parent Balance Planner, $9. A printable PDF sold on Etsy.",
+     "https://www.etsy.com/listing/4649216611/2027-planner-printable-for-teacher-moms",
+     "See the planner"
+    ],
+    [
+     "15-Minute Cleaning Schedule, $4. A printable PDF sold on Etsy.",
+     "https://www.etsy.com/listing/4649494442",
+     "See the schedule"
+    ]
    ]
   }
  ],
@@ -148,9 +212,11 @@ var D={
     "free-resources.html"
    ],
    "p": [
-    "From Firefighting to Systems. A flat-fee project, quoted on a free call.",
-    "services-leaders.html#fix-fires",
-    "See what you get"
+    [
+     "From Firefighting to Systems. A flat-fee project, quoted on a free call.",
+     "services-leaders.html#fix-fires",
+     "See what you get"
+    ]
    ]
   },
   {
@@ -165,9 +231,11 @@ var D={
     "free-resources.html"
    ],
    "p": [
-    "Student Discipline Reform. A flat-fee project, quoted on a free call.",
-    "services-leaders.html#fix-discipline",
-    "See what you get"
+    [
+     "Student Discipline Reform. A flat-fee project, quoted on a free call.",
+     "services-leaders.html#fix-discipline",
+     "See what you get"
+    ]
    ]
   },
   {
@@ -182,9 +250,11 @@ var D={
     "teachers-pet.html"
    ],
    "p": [
-    "Parents and Teachers, Both Taken Care Of. A flat-fee project, quoted on a free call.",
-    "services-leaders.html#fix-parents",
-    "See what you get"
+    [
+     "Parents and Teachers, Both Taken Care Of. A flat-fee project, quoted on a free call.",
+     "services-leaders.html#fix-parents",
+     "See what you get"
+    ]
    ]
   },
   {
@@ -199,9 +269,11 @@ var D={
     "teachers-pet.html"
    ],
    "p": [
-    "Making Sure Work Gets Done Right. A flat-fee project, quoted on a free call.",
-    "services-leaders.html#fix-accountability",
-    "See what you get"
+    [
+     "Making Sure Work Gets Done Right. A flat-fee project, quoted on a free call.",
+     "services-leaders.html#fix-accountability",
+     "See what you get"
+    ]
    ]
   },
   {
@@ -216,9 +288,11 @@ var D={
     "free-resources.html"
    ],
    "p": [
-    "Spring Reset, Part 4: Plan Next Year Now. Quoted on a free call.",
-    "services-leaders.html#spring-reset",
-    "See the Spring Reset"
+    [
+     "Spring Reset, Part 4: Plan Next Year Now. Quoted on a free call.",
+     "services-leaders.html#spring-reset",
+     "See the Spring Reset"
+    ]
    ]
   },
   {
@@ -233,9 +307,11 @@ var D={
     "teachers-pet.html"
    ],
    "p": [
-    "Budgeting and Finding Funding. A flat-fee project, quoted on a free call. No guarantee of funding.",
-    "services-leaders.html#fix-budget",
-    "See what you get"
+    [
+     "Budgeting and Finding Funding. A flat-fee project, quoted on a free call. No guarantee of funding.",
+     "services-leaders.html#fix-budget",
+     "See what you get"
+    ]
    ]
   },
   {
@@ -250,9 +326,11 @@ var D={
     "teachers-pet.html"
    ],
    "p": [
-    "AI Workflow Setup, $1,500. Two or three workflows set up, with your staff trained.",
-    "services-leaders.html",
-    "See leader services"
+    [
+     "AI Workflow Setup, $1,500. Two or three workflows set up, with your staff trained.",
+     "services-leaders.html",
+     "See leader services"
+    ]
    ]
   },
   {
@@ -267,9 +345,16 @@ var D={
     "free-resources.html"
    ],
    "p": [
-    "Spring Reset, Part 1: Protect Your People. Quoted on a free call.",
-    "services-leaders.html#spring-reset",
-    "See the Spring Reset"
+    [
+     "Spring Reset, Part 1: Protect Your People. Quoted on a free call.",
+     "services-leaders.html#spring-reset",
+     "See the Spring Reset"
+    ],
+    [
+     "Morale Booster. Appreciation days and staff gifts, planned for you. Quoted on a free call.",
+     "services-lagniappe.html",
+     "See the Morale Booster"
+    ]
    ]
   },
   {
@@ -284,13 +369,16 @@ var D={
     "sample-quick-check.html"
    ],
    "p": [
-    "90-minute staff sessions, or a Coaching Cycle for one teacher. Quoted on a free call.",
-    "services-leaders.html#staff-sessions",
-    "See the sessions"
+    [
+     "90-minute staff sessions, or a Coaching Cycle for one teacher. Quoted on a free call.",
+     "services-leaders.html#staff-sessions",
+     "See the sessions"
+    ]
    ]
   }
  ]
 };
+var CALL='https://calendly.com/leblanchelsea/30min';
 var LABEL={T:'I teach',L:'I lead a school'},H=['None','Under 1','1 to 3','4 to 6','7 or more'],MID=[0,.5,2,5,8],C=['','I can change it','I need a yes from someone','It is required'];
 var TIP=['','You can change this, so start here.','Take one small ask to the person who decides.',"You can't drop it, so look at how it gets done, not whether."];
 var r='',a=[],$=function(i){return document.getElementById(i)};
@@ -312,7 +400,7 @@ function draw(){
  $('s2').hidden=$('s3').hidden=!k.length;if(!k.length)return;
  $('fq').innerHTML=big.map(function(v){return '<fieldset><legend>'+v.x.n+'</legend><p class="lb">Does it follow you home?</p><div class="ch">'+b('o'+v.i,1,'Yes',v.o==1)+b('o'+v.i,2,'No',v.o==2)+'</div><p class="lb">Could it be done differently?</p><div class="ch">'+[1,2,3].map(function(c){return b('c'+v.i,c,C[c],v.c==c)}).join('')+'</div></fieldset>'}).join('');
  var top=k.slice(0,3),tx=text(k);
- $('out').innerHTML='<h2>'+(top.length>1?'Your Top '+top.length:'Your Biggest One So Far')+'</h2><p class="lead">'+verdict(k)+'</p>'+top.map(function(v){return '<article class="res"><h3>'+v.x.n+'</h3><p class="hint">'+hrs(v.h)+(v.o==1?', and it follows you home':'')+'</p><div class="mt" aria-hidden="true"><i style="width:'+v.s/k[0].s*100+'%"></i></div>'+(v.c?'<p>'+TIP[v.c]+'</p>':'')+'<p class="lb">Try this first</p><ul>'+v.x.s.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul><p class="lb">Free</p><p><a href="'+v.x.f[1]+'">'+v.x.f[0]+'</a></p><p class="lb">If you want help with it</p>'+(v.x.p?'<p>'+v.x.p[0]+' <a href="'+v.x.p[1]+'">'+v.x.p[2]+'</a></p>':'<p>This one is up to your school, so there is nothing to buy. Your one-week log is the best place to start that conversation.</p>')+'</article>'}).join('')+
+ $('out').innerHTML='<h2>'+(top.length>1?'Your Top '+top.length:'Your Biggest One So Far')+'</h2><p class="lead">'+verdict(k)+'</p>'+top.map(function(v){return '<article class="res"><h3>'+v.x.n+'</h3><p class="hint">'+hrs(v.h)+(v.o==1?', and it follows you home':'')+'</p><div class="mt" aria-hidden="true"><i style="width:'+v.s/k[0].s*100+'%"></i></div>'+(v.c?'<p>'+TIP[v.c]+'</p>':'')+'<p class="lb">Try this first</p><ul>'+v.x.s.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul><p class="lb">Free</p><p><a href="'+v.x.f[1]+'">'+v.x.f[0]+'</a></p><p class="lb">If you want help with it</p>'+(v.x.p.length?'<ul>'+v.x.p.map(function(p){return '<li>'+p[0]+' <a href="'+p[1]+'">'+p[2]+'</a></li>'}).join('')+'</ul>':'<p>This one is mostly up to your school, so there is nothing to buy. I can help you plan what to ask for.</p>')+'<p><a href="'+CALL+'"><b>Book a free 20-minute call about this</b></a></p>'+'</article>'}).join('')+
  (r=='L'&&MID[k[0].h]/k.reduce(function(n,v){return n+MID[v.h]},0)<.35?'<article class="res"><h3>Not sure where to start?</h3><p>When it is spread out like this, the Systems Audit looks at the whole office. $950, 2 weeks, with written findings and a 90-day roadmap. <a href="services-leaders.html">See leader services</a></p></article>':'')+
  '<p class="small">Ranked by hours, with extra weight for anything that follows you home.</p><h2>Want to Talk It Through?</h2><p>Book a free 20-minute call. Email me your results first and we can start there. Please leave out names of students, families and staff.</p><div class="cta-row"><a class="btn" href="https://calendly.com/leblanchelsea/30min">Book a free call</a> <a class="btn" href="mailto:chelsea@capableschools.com?subject='+encodeURIComponent('My Workload Check')+'&body='+encodeURIComponent(tx)+'">Email my results</a> <button type="button" class="btn" id="cp">Copy my results</button></div><p id="cm" role="status"></p><label class="lb" for="tx">Your results as text</label><textarea id="tx" rows="7" readonly>'+tx+'</textarea><p><button type="button" class="c" id="rs">Start over</button></p>'}
 document.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;var k=t.getAttribute('data-k'),v=t.getAttribute('data-v');
