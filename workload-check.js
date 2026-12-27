@@ -294,6 +294,11 @@ var D={
      "See prices and start the form"
     ],
     [
+     "Coverage and Sub Plan Kit, $29. A coverage order, daily sheets, sub folder pages, emergency plans and a tracker you can edit for your school.",
+     "coverage-kit.html",
+     "See the kit"
+    ],
+    [
      "Spring Reset, Part 4: Plan Next Year Now. Quoted on a free call.",
      "services-leaders.html#spring-reset",
      "See the Spring Reset"
