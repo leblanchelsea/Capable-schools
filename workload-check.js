@@ -49,17 +49,17 @@ var D={
      "See the template"
     ],
     [
-     "Math Rx Packet, Grade 3, $20.",
+     "Math Rx Pathway Packet, Grade 3, $20.",
      "https://www.teacherspayteachers.com/Product/Math-Rx-Pathway-Packet-Grade-3-18885336",
      "Get Grade 3"
     ],
     [
-     "Math Rx Packet, Grade 6, $20.",
+     "Math Rx Pathway Packet, Grade 6, $20.",
      "https://www.teacherspayteachers.com/Product/Grade-6-Math-Rx-Intervention-Pathway-Packet-18911627",
      "Get Grade 6"
     ],
     [
-     "Math Intervention Guide, Grade 7, $20.",
+     "Math Rx Pathway Packet, Grade 7, $20.",
      "https://www.teacherspayteachers.com/Product/Grade-7-Math-Intervention-Guide-Answer-Codes-Small-Group-Pathway-Packet-18921210",
      "Get Grade 7"
     ]
@@ -158,17 +158,17 @@ var D={
      "See the stations"
     ],
     [
-     "Math Rx Packet, Grade 3, $20.",
+     "Math Rx Pathway Packet, Grade 3, $20.",
      "https://www.teacherspayteachers.com/Product/Math-Rx-Pathway-Packet-Grade-3-18885336",
      "Get Grade 3"
     ],
     [
-     "Math Rx Packet, Grade 6, $20.",
+     "Math Rx Pathway Packet, Grade 6, $20.",
      "https://www.teacherspayteachers.com/Product/Grade-6-Math-Rx-Intervention-Pathway-Packet-18911627",
      "Get Grade 6"
     ],
     [
-     "Math Intervention Guide, Grade 7, $20.",
+     "Math Rx Pathway Packet, Grade 7, $20.",
      "https://www.teacherspayteachers.com/Product/Grade-7-Math-Intervention-Guide-Answer-Codes-Small-Group-Pathway-Packet-18921210",
      "Get Grade 7"
     ]
