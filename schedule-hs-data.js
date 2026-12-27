@@ -1,0 +1,1 @@
+const HSBLANK=()=>({school:'',start:460,end:905,periods:7,pm:50,pass:5,lunch:30,lunchP:5,shifts:1,hr:0,hrP:1,hrN:'Homeroom',ab:false,enroll:'',cap:25,goal:'choice',teachers:[{n:'',d:'',max:6,off:''}],courses:[{n:'English I',g:'9',s:2,req:true,t:'',room:''}]});
