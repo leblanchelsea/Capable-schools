@@ -342,7 +342,7 @@ var D={
    ],
    "p": [
     [
-     "AI Workflow Setup, $1,500. Two or three workflows set up, with your staff trained.",
+     "Systems Audit, $950. Two weeks, with written findings and a 90-day roadmap.",
      "services-leaders.html",
      "See leader services"
     ]
