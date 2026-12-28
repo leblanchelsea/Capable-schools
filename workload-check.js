@@ -212,7 +212,7 @@ var D={
    ],
    "p": [
     [
-     "From Firefighting to Systems. A flat-fee project, from $900.",
+     "From Firefighting to Systems. A flat-fee project, from $600 for one area.",
      "services-leaders.html#fix-fires",
      "See what you get"
     ]
@@ -255,7 +255,7 @@ var D={
    ],
    "p": [
     [
-     "A system for parent contacts. From Firefighting to Systems, a flat-fee project from $900.",
+     "A system for parent contacts. From Firefighting to Systems, a flat-fee project, from $600 for one area.",
      "services-leaders.html#fix-fires",
      "See what you get"
     ]
@@ -274,7 +274,7 @@ var D={
    ],
    "p": [
     [
-     "A system for staff follow-through. From Firefighting to Systems, a flat-fee project from $900.",
+     "A system for staff follow-through. From Firefighting to Systems, a flat-fee project, from $600 for one area.",
      "services-leaders.html#fix-fires",
      "See what you get"
     ]
@@ -341,7 +341,7 @@ var D={
    ],
    "p": [
     [
-     "Find the repeat work and build a system for it. From Firefighting to Systems, a flat-fee project from $900.",
+     "Find the repeat work and build a system for it. From Firefighting to Systems, a flat-fee project, from $600 for one area.",
      "services-leaders.html#fix-fires",
      "See what you get"
     ]
@@ -420,7 +420,7 @@ function draw(){
  $('fq').innerHTML=big.map(function(v){return '<fieldset><legend>'+v.x.n+'</legend><p class="lb">Does it follow you home?</p><div class="ch">'+b('o'+v.i,1,'Yes',v.o==1)+b('o'+v.i,2,'No',v.o==2)+'</div><p class="lb">Could it be done differently?</p><div class="ch">'+[1,2,3].map(function(c){return b('c'+v.i,c,C[c],v.c==c)}).join('')+'</div></fieldset>'}).join('');
  var top=k.slice(0,3),tx=text(k);
  $('out').innerHTML='<h2>'+(top.length>1?'Your Top '+top.length:'Your Biggest One So Far')+'</h2><p class="lead">'+verdict(k)+'</p>'+top.map(function(v){return '<article class="res"><h3>'+v.x.n+'</h3><p class="hint">'+hrs(v.h)+(v.o==1?', and it follows you home':'')+'</p><div class="mt" aria-hidden="true"><i style="width:'+v.s/k[0].s*100+'%"></i></div>'+(v.c?'<p>'+TIP[v.c]+'</p>':'')+'<p class="lb">Try this first</p><ul>'+v.x.s.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul><p class="lb">Free</p><p><a href="'+v.x.f[1]+'">'+v.x.f[0]+'</a></p><p class="lb">If you want help with it</p>'+(v.x.p.length?'<ul>'+v.x.p.map(function(p){return '<li>'+p[0]+' <a href="'+p[1]+'">'+p[2]+'</a></li>'}).join('')+'</ul>':'<p>This one is mostly up to your school, so there is nothing to buy. I can help you plan what to ask for.</p>')+'<p><a href="'+CALL+'"><b>Book a free 20-minute call about this</b></a></p>'+'</article>'}).join('')+
- (r=='L'&&MID[k[0].h]/k.reduce(function(n,v){return n+MID[v.h]},0)<.35?'<article class="res"><h3>Not sure where to start?</h3><p>When it is spread out like this, start with a fire log. From Firefighting to Systems finds what keeps repeating and builds a system for it, from $900. <a href="services-leaders.html#fix-fires">See what you get</a></p></article>':'')+
+ (r=='L'&&MID[k[0].h]/k.reduce(function(n,v){return n+MID[v.h]},0)<.35?'<article class="res"><h3>Not sure where to start?</h3><p>When it is spread out like this, start with a fire log. From Firefighting to Systems finds what keeps repeating and builds a system for it, from $600 for one area. <a href="services-leaders.html#fix-fires">See what you get</a></p></article>':'')+
  '<p class="small">Ranked by hours, with extra weight for anything that follows you home.</p><h2>Want to Talk It Through?</h2><p>Book a free 20-minute call. Email me your results first and we can start there. Please leave out names of students, families and staff.</p><div class="cta-row"><a class="btn" href="https://calendly.com/leblanchelsea/30min">Book a free call</a> <a class="btn" href="mailto:chelsea@capableschools.com?subject='+encodeURIComponent('My Workload Check')+'&body='+encodeURIComponent(tx)+'">Email my results</a> <button type="button" class="btn" id="cp">Copy my results</button></div><p id="cm" role="status"></p><label class="lb" for="tx">Your results as text</label><textarea id="tx" rows="7" readonly>'+tx+'</textarea><p><button type="button" class="c" id="rs">Start over</button></p>'}
 document.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;var k=t.getAttribute('data-k'),v=t.getAttribute('data-v');
  if(k){if(k=='role'){if(r!=v){r=v;a=[]}}else at(+k.slice(1))[k[0]]=+v;draw();var n=document.querySelector('[data-k="'+k+'"][data-v="'+v+'"]');if(n)n.focus({preventScroll:true})}
