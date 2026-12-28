@@ -271,3 +271,7 @@ footer{background:#4A3A2E}
 
 p>.btn{margin-top:5px;margin-bottom:5px}
 .grid>.item{padding:18px 20px}.grid>.item h3{margin:0 0 6px}.grid>.item p{margin:0}
+.tag{display:inline-block;font:700 .82rem/1 var(--label);letter-spacing:.02em;padding:7px 12px;border-radius:999px;margin:0 0 10px;border:2px solid transparent;white-space:nowrap}
+.tag.dl{background:#46603B;color:#fff}.tag.od{background:#F0C9B3;color:#3B2A22;border-color:#C98A6B}.tag.cl{background:#fff;color:#3B2A22;border-color:#6B4A3A}.tag.fr{background:#F6EEDF;color:#2F3D28;border-color:#7A8C68}
+.keybar{background:#fff;border-bottom:2px solid var(--line);padding:16px 0}.keybar ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.keybar li{display:grid;grid-template-columns:8.6rem minmax(0,1fr);gap:12px;align-items:center;margin:0;font-size:1.02rem;line-height:1.3}.keybar .tag{margin:0;text-align:center}
+.fcard .go,.fix .go{display:block;margin-top:10px;font-weight:700;color:var(--leaf)}.fix .btn{margin-top:12px}.qp a b+span{display:block}.qp a .tag{margin:8px 0 0;font-size:.74rem;padding:5px 10px;color:inherit}.qp a .tag.dl{color:#fff}
