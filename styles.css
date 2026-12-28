@@ -268,3 +268,6 @@ h2{position:relative}
 .center h2::after{content:"";display:block;width:90px;height:14px;margin:12px auto 0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 14' fill='none' stroke='%23C26A4A' stroke-width='1.6' stroke-linecap='round'><path d='M4 7h30M56 7h30'/><path d='M45 12C40 8 40 4 45 1c5 3 5 7 0 11z' fill='%23C26A4A'/></svg>") no-repeat center}
 footer{background:#4A3A2E}
 .promo{letter-spacing:.04em}
+
+p>.btn{margin-top:5px;margin-bottom:5px}
+.grid>.item{padding:18px 20px}.grid>.item h3{margin:0 0 6px}.grid>.item p{margin:0}

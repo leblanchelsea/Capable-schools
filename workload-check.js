@@ -213,7 +213,7 @@ var D={
    ],
    "p": [
     [
-     "From Firefighting to Systems. A flat-fee project, quoted on a free call.",
+     "From Firefighting to Systems. A flat-fee project, from $900.",
      "services-leaders.html#fix-fires",
      "See what you get"
     ]
@@ -237,7 +237,7 @@ var D={
      "See the kit"
     ],
     [
-     "Student Discipline Reform. A flat-fee project, quoted on a free call.",
+     "Student Discipline Reform. A flat-fee project, from $900.",
      "services-leaders.html#fix-discipline",
      "See what you get"
     ]
@@ -256,7 +256,7 @@ var D={
    ],
    "p": [
     [
-     "Parents and Teachers, Both Taken Care Of. A flat-fee project, quoted on a free call.",
+     "Parents and Teachers, Both Taken Care Of. A flat-fee project, from $900.",
      "services-leaders.html#fix-parents",
      "See what you get"
     ]
@@ -275,7 +275,7 @@ var D={
    ],
    "p": [
     [
-     "Making Sure Work Gets Done Right. A flat-fee project, quoted on a free call.",
+     "Making Sure Work Gets Done Right. A flat-fee project, from $900.",
      "services-leaders.html#fix-accountability",
      "See what you get"
     ]
@@ -323,7 +323,7 @@ var D={
    ],
    "p": [
     [
-     "Budgeting and Finding Funding. A flat-fee project, quoted on a free call. No guarantee of funding.",
+     "Budgeting and Finding Funding. A flat-fee project, from $900. No guarantee of funding.",
      "services-leaders.html#fix-budget",
      "See what you get"
     ]
