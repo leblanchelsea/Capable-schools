@@ -102,6 +102,11 @@ var D={
    ],
    "p": [
     [
+     "Classroom Behavior Kit, $15. What to do, what to say and what to try next when behavior keeps stopping your lesson.",
+     "classroom-behavior-kit.html",
+     "See the kit"
+    ],
+    [
      "Handling Tough Situations, $20. Tell me about up to five situations, and I write out what to do, what to say and what to write down.",
      "services-teachers.html#parent-messages",
      "See how it works"
