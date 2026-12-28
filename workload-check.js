@@ -147,8 +147,8 @@ var D={
     "Teach one gap per group per week."
    ],
    "f": [
-    "Free math quick check sample",
-    "sample-quick-check.html"
+    "Free tool: Show Me the Wrong Answer",
+    "wrong-answer.html"
    ],
    "p": [
     [
@@ -379,8 +379,8 @@ var D={
     "Pick one training topic teachers ask for."
    ],
    "f": [
-    "Free math quick check sample",
-    "sample-quick-check.html"
+    "Free tool: Show Me the Wrong Answer",
+    "wrong-answer.html"
    ],
    "p": [
     [
