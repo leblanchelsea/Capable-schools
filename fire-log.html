@@ -8,7 +8,7 @@ textarea{width:100%;font:inherit;padding:12px;border:2px solid #b99d62;border-ra
 <button id="mic" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span id="ml">Tap and talk</span></button>
 <label for="t"><b>What happened</b></label><textarea id="t" rows="3"></textarea>
 <div id="pick" hidden><p id="cat" style="font-size:20px;margin:16px 0 8px"></p><div class="row"><button id="chg" type="button">Change something</button></div></div><div id="more" hidden><h2>What was it?</h2><div class="row" id="k"></div><h2>About how many minutes?</h2><div class="row" id="m"></div><h2>Has this happened before?</h2><div class="row" id="b"></div><h2>Who else could have handled it?</h2><div class="row" id="w"></div></div>
-<button id="save" type="button" disabled>Save it</button><p id="msg" role="status"></p>
+<button id="save" type="button" disabled>Save it</button><p id="msg" role="status"></p><div class="row" style="justify-content:center;margin-bottom:14px"><button id="cp" type="button" hidden>Copy the link</button><button id="kb" type="button" hidden>Type it instead</button></div>
 <p class="soft">The date and time are saved for you. Tap Change something if the category is wrong. Your phone's voice service turns your words into text, so don't say names.</p></main>
 <script>(function(){
 var $=function(i){return document.getElementById(i)},SHORT={demo:'1FAIpQLSecZGCPcF5T3C1-83lAsYMHpFgT-dcz6tEHRHluLDaJmkys7w'},F=new URLSearchParams(location.search).get('f')||SHORT[location.search.slice(1).toLowerCase()]||'';if(!/^[\w-]{20,120}$/.test(F))F='';
@@ -22,14 +22,33 @@ function guess(x){x=x.toLowerCase();var g={},best=0;KW.forEach(function(r,i){var
  if(/\b(again|every (day|week|morning)|keeps? happening|happened before|always)\b/.test(x))g.b='Yes';else if(/\b(first time|never happened)\b/.test(x))g.b='No';var c=x.match(/\b(office|secretary|front desk|teacher|assistant principal|a\.?p\.?|custodian|janitor|tech)\b[^.]{0,20}\b(could have|could\'ve|should have|should\'ve|can handle|could handle)/);if(c)g.w=/office|secretary|front/.test(c[1])?O.w[1]:/^teacher/.test(c[1])?O.w[2]:/custodian|janitor|tech/.test(c[1])?O.w[4]:O.w[3];else if(/only me|only i could/.test(x))g.w=O.w[0];return g}
 function draw(){Object.keys(O).forEach(function(q){$(q).innerHTML='';O[q].forEach(function(v){var b=document.createElement('button');b.type='button';b.textContent=v;b.setAttribute('aria-pressed',s[q]===v);b.onclick=function(){s[q]=s[q]===v?'':v;touched[q]=1;draw();var z=$(q).children[O[q].indexOf(v)];z&&z.focus()};$(q).appendChild(b)})});$('save').disabled=!s.k||!F;$('cat').innerHTML='Filed under <b>'+(s.k||'')+'</b>'+(s.m?', about '+s.m+' minutes':'')+(s.b=='Yes'?', happened before':'')+(s.w?', could go to: '+s.w.toLowerCase():'')}
 function read(){var x=$('t').value;$('pick').hidden=!x.trim();var g=guess(x);if(x.trim()&&!g.k)g.k='Something else';Object.keys(O).forEach(function(q){if(!touched[q])s[q]=g[q]||''});draw()}
-$('t').oninput=function(){stopC();read()};var tm=0;function stopC(){clearInterval(tm);tm=0;$('save').textContent='Save it'}function count(){if($('save').disabled)return;stopC();var n=4;$('save').textContent='Saving in 4';tm=setInterval(function(){n--;if(n<1){stopC();$('save').click()}else $('save').textContent='Saving in '+n},1000)}$('chg').onclick=function(){stopC();$('more').hidden=false;$('pick').hidden=true;$('k').children[0].focus()};var heard=false;
+$('t').oninput=function(){stopC();read()};var tm=0;function stopC(){clearInterval(tm);tm=0;$('save').textContent='Save it'}function count(){if($('save').disabled)return;stopC();var n=4;$('save').textContent='Saving in 4';tm=setInterval(function(){n--;if(n<1){stopC();$('save').click()}else $('save').textContent='Saving in '+n},1000)}$('chg').onclick=function(){stopC();$('more').hidden=false;$('pick').hidden=true;$('k').children[0].focus()};
 var SR=window.SpeechRecognition||window.webkitSpeechRecognition,rec,on=false,base='';
 function off(m){on=false;$('mic').classList.remove('on');$('ml').textContent='Tap and talk';if(m)$('msg').textContent=m}
-$('mic').onclick=function(){$('msg').textContent='';if(!SR){$('t').focus();$('msg').textContent='Tap the microphone on your keyboard and talk.';return}
- if(on){rec.stop();return}stopC();heard=false;base=$('t').value.trim();rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=false;
- rec.onresult=function(e){var x='';for(var i=0;i<e.results.length;i++)x+=e.results[i][0].transcript;$('t').value=(base?base+' ':'')+x.trim();heard=!!x.trim();read()};
- rec.onerror=function(e){off(e.error=='not-allowed'||e.error=='service-not-allowed'?'The microphone is off for this page. Turn it on, or tap the box and use the microphone on your keyboard.':'I didn\'t catch that. Try again, or tap the box and type.')};
- rec.onend=function(){off();if(heard&&$('more').hidden)count()};try{rec.start();on=true;$('mic').classList.add('on');$('ml').textContent='Listening. Tap to stop'}catch(x){off('Tap the box and use the microphone on your keyboard.')}};
+var UA=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1),INAPP=(IOS&&!/Safari\//.test(UA))||/; wv\)/.test(UA)||/FBAN|FBAV|Instagram|Line\//.test(UA),HOME=IOS&&navigator.standalone,wd=0,got='',told=false;
+var BR=IOS?'Safari':'Chrome';
+function help(code){told=true;var m;
+ if(INAPP)m='This page opened inside another app, and the button can\'t use the microphone there. Tap Copy the link, then paste it into '+BR+'.';
+ else if(HOME)m='The button can\'t use the microphone from the home screen on some iPhones. Open the page in Safari.';
+ else if(code=='not-allowed')m='The microphone is blocked for this page. '+(IOS?'In Safari, tap the button next to the web address, find Microphone, and choose Allow.':'In Chrome, tap the button to the left of the web address, then Permissions, and turn on Microphone.')+' Then reload the page.';
+ else if(code=='service-not-allowed')m=IOS?'Your iPhone\'s dictation is off. Go to Settings, General, Keyboard, and turn on Enable Dictation. Then reload the page.':'Your phone\'s speech service is off. Check that the Google app is on and up to date.';
+ else if(code=='audio-capture')m='Another app is using the microphone. End any voice call or recording, then tap the button again.';
+ else if(code=='network')m='Turning speech into text needs the internet. Check your connection and tap the button again.';
+ else if(code=='no-start')m='The microphone didn\'t start. End any voice call, then tap the button again.';
+ else if(code=='no-speech'||code=='empty')m='I didn\'t hear anything. Tap the button, wait for it to turn red, then talk.';
+ else m='This browser can\'t use the button. Tap Copy the link, then paste it into '+BR+'.';
+ $('msg').textContent=m+' (Code: '+code+')';$('cp').hidden=!(INAPP||HOME||code=='unsupported');$('kb').hidden=false}
+$('cp').onclick=function(){var u=location.href,d=function(){$('cp').textContent='Copied. Paste it into '+BR},f=function(){prompt2(u)};navigator.clipboard?navigator.clipboard.writeText(u).then(d,f):f()};
+function prompt2(u){$('msg').textContent='Type this into '+BR+': '+u.replace('https://','')}
+$('kb').onclick=function(){stopC();$('t').focus()};
+$('mic').onclick=function(){if(on){rec.stop();return}$('msg').textContent='';$('cp').hidden=$('kb').hidden=true;told=false;got='';stopC();if(!SR){help('unsupported');return}
+ base=$('t').value.trim();var me=rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=false;$('ml').textContent='Starting...';
+ clearTimeout(wd);wd=setTimeout(function(){if(!on&&me===rec){help('no-start');off();try{me.abort()}catch(x){}}},6000);
+ var live=function(){if(me!==rec)return;clearTimeout(wd);on=true;$('mic').classList.add('on');$('ml').textContent='Listening. Tap to stop'};rec.onstart=rec.onaudiostart=live;
+ rec.onresult=function(e){if(me!==rec)return;live();var x='';for(var i=0;i<e.results.length;i++)x+=e.results[i][0].transcript+' ';got=x.trim();$('t').value=(base?base+' ':'')+got;read()};
+ rec.onerror=function(e){if(me!==rec||e.error=='aborted'&&told)return;clearTimeout(wd);off();if(!got)help(e.error||'unknown')};
+ rec.onend=function(){if(me!==rec)return;clearTimeout(wd);off();if(got){if($('more').hidden)count()}else if(!told)help('empty')};
+ try{rec.start()}catch(x){clearTimeout(wd);off();help('no-start')}};
 $('save').onclick=function(){stopC();var d=new URLSearchParams();Object.keys(O).forEach(function(q){if(s[q])d.append(E[q],s[q])});if($('t').value.trim())d.append(E.t,$('t').value.trim());$('save').disabled=true;$('msg').textContent='Sending...';if(on)rec.stop();
  fetch('https://docs.google.com/forms/d/e/'+F+'/formResponse',{method:'POST',mode:'no-cors',body:d}).then(function(){var c=s.k;$('t').value='';s={};touched={};$('more').hidden=$('pick').hidden=true;draw();$('msg').textContent='Sent to your log under '+c+'.';scrollTo(0,0)},function(){$('msg').textContent='That didn\'t send. Check your connection and tap Save it again.';draw()})};
 if(!F)$('msg').textContent='This link is missing its form. Ask Capable Schools for the right link.';draw();window.__g=guess})();</script></body></html>
