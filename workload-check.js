@@ -25,8 +25,8 @@ var D={
      "See my store"
     ],
     [
-     "Lesson Review, $75. I review one lesson you record and send you a one-page analysis with next steps.",
-     "services-teachers.html#teacher-help",
+     "Lesson Review, $75 ($50 for the first five teachers). I review one lesson you record and send you a one-page analysis with next steps.",
+     "services-teachers.html#lesson-review",
      "See the Lesson Review"
     ]
    ]
@@ -83,9 +83,9 @@ var D={
      "See the template"
     ],
     [
-     "Parent Communication Toolkit. Message templates, scripts for hard conversations and a simple record. Price given on a free call.",
-     "services-teachers.html#teacher-help",
-     "See the toolkit"
+     "Handling Tough Situations, $20. Tell me about up to five situations, and I write out what to do, what to say and what to write down.",
+     "services-teachers.html#parent-messages",
+     "See how it works"
     ]
    ]
   },
@@ -102,9 +102,14 @@ var D={
    ],
    "p": [
     [
-     "Coaching Cycle on one behavior goal, all remote. Quoted on a free call.",
-     "services-teachers.html#coaching",
-     "See how coaching works"
+     "Handling Tough Situations, $20. Tell me about up to five situations, and I write out what to do, what to say and what to write down.",
+     "services-teachers.html#parent-messages",
+     "See how it works"
+    ],
+    [
+     "Lesson Review, $75 ($50 for the first five teachers). I review one lesson you record and send you a one-page analysis with next steps.",
+     "services-teachers.html#lesson-review",
+     "See the Lesson Review"
     ]
    ]
   },
@@ -119,13 +124,7 @@ var D={
     "Free guides",
     "free-resources.html"
    ],
-   "p": [
-    [
-     "1-on-1 Workload Check. A call and a short written plan for what to cut, share or simplify. Price given on a free call.",
-     "services-teachers.html#teacher-help",
-     "See the Workload Check"
-    ]
-   ]
+   "p": []
   },
   {
    "n": "Meetings and duty",
@@ -256,8 +255,8 @@ var D={
    ],
    "p": [
     [
-     "Parents and Teachers, Both Taken Care Of. A flat-fee project, from $900.",
-     "services-leaders.html#fix-parents",
+     "A system for parent contacts. From Firefighting to Systems, a flat-fee project from $900.",
+     "services-leaders.html#fix-fires",
      "See what you get"
     ]
    ]
@@ -275,8 +274,8 @@ var D={
    ],
    "p": [
     [
-     "Making Sure Work Gets Done Right. A flat-fee project, from $900.",
-     "services-leaders.html#fix-accountability",
+     "A system for staff follow-through. From Firefighting to Systems, a flat-fee project from $900.",
+     "services-leaders.html#fix-fires",
      "See what you get"
     ]
    ]
@@ -323,8 +322,8 @@ var D={
    ],
    "p": [
     [
-     "Budgeting and Finding Funding. A flat-fee project, from $900. No guarantee of funding.",
-     "services-leaders.html#fix-budget",
+     "Budget and Funding Support, from $375. Private grants, foundations and local donors, no federal funds. No guarantee of funding.",
+     "services-leaders.html#funding",
      "See what you get"
     ]
    ]
@@ -342,9 +341,9 @@ var D={
    ],
    "p": [
     [
-     "Systems Audit, $950. Two weeks, with written findings and a 90-day roadmap.",
-     "services-leaders.html",
-     "See leader services"
+     "Find the repeat work and build a system for it. From Firefighting to Systems, a flat-fee project from $900.",
+     "services-leaders.html#fix-fires",
+     "See what you get"
     ]
    ]
   },
@@ -385,9 +384,14 @@ var D={
    ],
    "p": [
     [
-     "90-minute staff sessions, or a Coaching Cycle for one teacher. Quoted on a free call.",
+     "90-minute staff sessions, from $300.",
      "services-leaders.html#staff-sessions",
      "See the sessions"
+    ],
+    [
+     "Coaching Cycle, $425 per teacher.",
+     "services-leaders.html#coaching",
+     "See how coaching works"
     ]
    ]
   }
@@ -416,7 +420,7 @@ function draw(){
  $('fq').innerHTML=big.map(function(v){return '<fieldset><legend>'+v.x.n+'</legend><p class="lb">Does it follow you home?</p><div class="ch">'+b('o'+v.i,1,'Yes',v.o==1)+b('o'+v.i,2,'No',v.o==2)+'</div><p class="lb">Could it be done differently?</p><div class="ch">'+[1,2,3].map(function(c){return b('c'+v.i,c,C[c],v.c==c)}).join('')+'</div></fieldset>'}).join('');
  var top=k.slice(0,3),tx=text(k);
  $('out').innerHTML='<h2>'+(top.length>1?'Your Top '+top.length:'Your Biggest One So Far')+'</h2><p class="lead">'+verdict(k)+'</p>'+top.map(function(v){return '<article class="res"><h3>'+v.x.n+'</h3><p class="hint">'+hrs(v.h)+(v.o==1?', and it follows you home':'')+'</p><div class="mt" aria-hidden="true"><i style="width:'+v.s/k[0].s*100+'%"></i></div>'+(v.c?'<p>'+TIP[v.c]+'</p>':'')+'<p class="lb">Try this first</p><ul>'+v.x.s.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul><p class="lb">Free</p><p><a href="'+v.x.f[1]+'">'+v.x.f[0]+'</a></p><p class="lb">If you want help with it</p>'+(v.x.p.length?'<ul>'+v.x.p.map(function(p){return '<li>'+p[0]+' <a href="'+p[1]+'">'+p[2]+'</a></li>'}).join('')+'</ul>':'<p>This one is mostly up to your school, so there is nothing to buy. I can help you plan what to ask for.</p>')+'<p><a href="'+CALL+'"><b>Book a free 20-minute call about this</b></a></p>'+'</article>'}).join('')+
- (r=='L'&&MID[k[0].h]/k.reduce(function(n,v){return n+MID[v.h]},0)<.35?'<article class="res"><h3>Not sure where to start?</h3><p>When it is spread out like this, the Systems Audit looks at the whole office. $950, 2 weeks, with written findings and a 90-day roadmap. <a href="services-leaders.html">See leader services</a></p></article>':'')+
+ (r=='L'&&MID[k[0].h]/k.reduce(function(n,v){return n+MID[v.h]},0)<.35?'<article class="res"><h3>Not sure where to start?</h3><p>When it is spread out like this, start with a fire log. From Firefighting to Systems finds what keeps repeating and builds a system for it, from $900. <a href="services-leaders.html#fix-fires">See what you get</a></p></article>':'')+
  '<p class="small">Ranked by hours, with extra weight for anything that follows you home.</p><h2>Want to Talk It Through?</h2><p>Book a free 20-minute call. Email me your results first and we can start there. Please leave out names of students, families and staff.</p><div class="cta-row"><a class="btn" href="https://calendly.com/leblanchelsea/30min">Book a free call</a> <a class="btn" href="mailto:chelsea@capableschools.com?subject='+encodeURIComponent('My Workload Check')+'&body='+encodeURIComponent(tx)+'">Email my results</a> <button type="button" class="btn" id="cp">Copy my results</button></div><p id="cm" role="status"></p><label class="lb" for="tx">Your results as text</label><textarea id="tx" rows="7" readonly>'+tx+'</textarea><p><button type="button" class="c" id="rs">Start over</button></p>'}
 document.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;var k=t.getAttribute('data-k'),v=t.getAttribute('data-v');
  if(k){if(k=='role'){if(r!=v){r=v;a=[]}}else at(+k.slice(1))[k[0]]=+v;draw();var n=document.querySelector('[data-k="'+k+'"][data-v="'+v+'"]');if(n)n.focus({preventScroll:true})}
