@@ -102,19 +102,14 @@ var D={
    ],
    "p": [
     [
-     "Classroom Behavior Kit, $15. What to do, what to say and what to try next when behavior keeps stopping your lesson.",
-     "classroom-behavior-kit.html",
-     "See the kit"
+     "Lesson Review, $75 ($50 for the first five teachers). Send a clip or a whole lesson and pick classroom management. I look for the root cause and tell you what to try first.",
+     "services-teachers.html#lesson-review",
+     "See the Lesson Review"
     ],
     [
      "Handling Tough Situations, $20. Tell me about up to five situations, and I write out what to do, what to say and what to write down.",
      "services-teachers.html#parent-messages",
      "See how it works"
-    ],
-    [
-     "Lesson Review, $75 ($50 for the first five teachers). I review one lesson you record and send you a one-page analysis with next steps.",
-     "services-teachers.html#lesson-review",
-     "See the Lesson Review"
     ]
    ]
   },
